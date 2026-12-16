@@ -20,8 +20,10 @@ SEASON = 2027
 TIMEOUT = 30
 KENPOM_URL = "https://kenpom.com"
 TEAMSHEETS_URL = f"https://www.warrennolan.com/basketball/{SEASON}/net-teamsheets-plus"
+NET_URL = "https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-net-rankings"
 KENPOM_MIN_ROWS = 360      # Division I has 365 teams; allow a little slack
 TEAMSHEETS_MIN_ROWS = 100  # the page lists about 125 teams
+NET_MIN_ROWS = 360
 
 # Fixed names by position, so rank columns no longer repeat the stat's name.
 KENPOM_COLUMNS = [
@@ -33,6 +35,12 @@ KENPOM_COLUMNS = [
 TEAMSHEET_COLUMNS = [
     "NET", "Team", "Conf", "W", "L", "NonConf_W", "NonConf_L", "Road_W", "Road_L",
     "NET_SOS", "NET_NCSOS", "KPI", "SOR", "WAB", "BPI", "POM", "TRank",
+]
+
+# Columns on the NET page that hold a win-loss record such as "10-1".
+NET_RECORD_COLUMNS = [
+    "Record", "Road", "Neutral", "Home", "Non-Div I",
+    "Quad 1", "Quad 2", "Quad 3", "Quad 4",
 ]
 
 scraped_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -156,12 +164,38 @@ def scrape_teamsheets():
         raise ValueError(f"no team sheets at {describe(response)}")
     return df
 
+def parse_net(html):
+    """Turn the NCAA NET rankings page into one row per team, with records split into wins and losses."""
+    table = pd.read_html(StringIO(html))[0]
+    # The page has shown its headers in both "Quad 1" and "QUAD 1" form.
+    table.columns = [str(column).strip().title() for column in table.columns]
+    needed = ["Rank", "School", "Conf"] + NET_RECORD_COLUMNS
+    missing = [column for column in needed if column not in table.columns]
+    if missing:
+        raise ValueError(f"NET layout changed: missing {missing}, found {list(table.columns)}")
+    df = table[["Rank", "School", "Conf"]].copy()
+    for column in NET_RECORD_COLUMNS:
+        name = column.replace("-", "").replace(" ", "")  # "Quad 1" -> "Quad1"
+        parts = table[column].astype(str).str.extract(r"^\s*(\d+)\s*-\s*(\d+)")
+        df[name + "_W"] = parts[0]
+        df[name + "_L"] = parts[1]
+    return df
+
+
+def scrape_net():
+    response = requests.get(NET_URL, timeout=TIMEOUT)
+    response.raise_for_status()
+    try:
+        return parse_net(response.text)
+    except ValueError as error:
+        raise ValueError(f"{error}; page was {describe(response)}") from None
 
 def main():
     failed = False
     for name, scrape, path, min_rows in (
         ("KenPom", scrape_kenpom, "kenpom.csv", KENPOM_MIN_ROWS),
         ("Team sheets", scrape_teamsheets, "teamsheets.csv", TEAMSHEETS_MIN_ROWS),
+        ("NET", scrape_net, "net.csv", NET_MIN_ROWS),
     ):
         try:
             save(scrape(), path, min_rows)
