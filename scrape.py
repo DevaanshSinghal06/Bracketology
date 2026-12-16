@@ -26,6 +26,7 @@ TEAMSHEETS_MIN_ROWS = 100  # the page lists about 125 teams
 NET_MIN_ROWS = 360
 TORVIK_URL = "https://barttorvik.com/"
 TORVIK_MIN_ROWS = 360
+TORVIK_COLUMNS = ["Rank", "Team", "Conf", "W", "L", "AdjOE", "AdjDE", "Barthag", "WAB"]
 
 # Fixed names by position, so rank columns no longer repeat the stat's name.
 KENPOM_COLUMNS = [
@@ -192,27 +193,37 @@ def scrape_net():
     except ValueError as error:
         raise ValueError(f"{error}; page was {describe(response)}") from None
 
-def parse_torvik(text):
-    """Turn Torvik's team results file into one row per team."""
-    table = pd.read_csv(StringIO(text))
-    table.columns = [str(column).strip().lower() for column in table.columns]
-    needed = ["rank", "team", "conf", "record", "adjoe", "adjde", "barthag", "wab"]
-    missing = [column for column in needed if column not in table.columns]
-    if missing:
-        raise ValueError(f"Torvik layout changed: missing {missing}, found {list(table.columns)}")
-    df = pd.DataFrame({
-        "Rank": table["rank"],
-        "Team": table["team"].astype(str).str.strip(),
-        "Conf": table["conf"],
-    })
-    parts = table["record"].astype(str).str.extract(r"^\s*(\d+)\s*[-\u2013]\s*(\d+)")
-    df["W"] = parts[0]
-    df["L"] = parts[1]
-    df["AdjOE"] = table["adjoe"]
-    df["AdjDE"] = table["adjde"]
-    df["Barthag"] = table["barthag"]
-    df["WAB"] = table["wab"]
-    return df
+def _cell(row, name):
+    """First piece of text in the cell with this class (the value; its rank sits underneath)."""
+    cell = row.find("td", class_=name)
+    return next(cell.stripped_strings, "") if cell else ""
+
+
+def parse_torvik(html):
+    """Turn Torvik's T-Rank page into one row per team."""
+    soup = BeautifulSoup(html, "lxml")
+    rows = []
+    for row in soup.find_all("tr", class_="seedrow"):
+        cells = row.find_all("td")
+        if len(cells) < 3:
+            continue
+        rank = cells[0].get_text(strip=True)
+        conf = cells[2].get_text(strip=True)
+        w, l = _record(_cell(row, "5"))
+        rows.append([
+            _rank(rank), _cell(row, "teamname"), conf, w, l,
+            _cell(row, "1"), _cell(row, "2"), _cell(row, "3"), _cell(row, "34"),
+        ])
+    df = pd.DataFrame(rows, columns=TORVIK_COLUMNS)
+    if df.empty:
+        raise ValueError("Torvik layout changed: no team rows found")
+    # Every team needs a name, a record and the three numbers Rule 1 uses.
+    numbers = df[["AdjOE", "AdjDE", "WAB"]].apply(pd.to_numeric, errors="coerce")
+    complete = df[(df["Team"] != "") & (df["W"] != "") & numbers.notna().all(axis=1)]
+    if len(complete) < len(df):
+        raise ValueError(f"Torvik layout changed: only {len(complete)} of {len(df)} rows parsed")
+    df[["AdjOE", "AdjDE", "WAB"]] = numbers  # "+2.8" -> 2.8
+    return df.drop_duplicates(subset="Team")
 
 
 def scrape_torvik():
