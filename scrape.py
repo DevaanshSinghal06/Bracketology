@@ -24,6 +24,8 @@ NET_URL = "https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-
 KENPOM_MIN_ROWS = 360      # Division I has 365 teams; allow a little slack
 TEAMSHEETS_MIN_ROWS = 100  # the page lists about 125 teams
 NET_MIN_ROWS = 360
+TORVIK_URL = f"https://barttorvik.com/{SEASON}_team_results.csv"
+TORVIK_MIN_ROWS = 360
 
 # Fixed names by position, so rank columns no longer repeat the stat's name.
 KENPOM_COLUMNS = [
@@ -190,12 +192,44 @@ def scrape_net():
     except ValueError as error:
         raise ValueError(f"{error}; page was {describe(response)}") from None
 
+def parse_torvik(text):
+    """Turn Torvik's team results file into one row per team."""
+    table = pd.read_csv(StringIO(text))
+    table.columns = [str(column).strip().lower() for column in table.columns]
+    needed = ["rank", "team", "conf", "record", "adjoe", "adjde", "barthag", "wab"]
+    missing = [column for column in needed if column not in table.columns]
+    if missing:
+        raise ValueError(f"Torvik layout changed: missing {missing}, found {list(table.columns)}")
+    df = pd.DataFrame({
+        "Rank": table["rank"],
+        "Team": table["team"].astype(str).str.strip(),
+        "Conf": table["conf"],
+    })
+    parts = table["record"].astype(str).str.extract(r"^\s*(\d+)\s*[-\u2013]\s*(\d+)")
+    df["W"] = parts[0]
+    df["L"] = parts[1]
+    df["AdjOE"] = table["adjoe"]
+    df["AdjDE"] = table["adjde"]
+    df["Barthag"] = table["barthag"]
+    df["WAB"] = table["wab"]
+    return df
+
+
+def scrape_torvik():
+    response = requests.get(TORVIK_URL, timeout=TIMEOUT)
+    response.raise_for_status()
+    try:
+        return parse_torvik(response.text)
+    except Exception as error:
+        raise ValueError(f"{error}; page was {describe(response)}") from None
+
 def main():
     failed = False
     for name, scrape, path, min_rows in (
         ("KenPom", scrape_kenpom, "kenpom.csv", KENPOM_MIN_ROWS),
         ("Team sheets", scrape_teamsheets, "teamsheets.csv", TEAMSHEETS_MIN_ROWS),
         ("NET", scrape_net, "net.csv", NET_MIN_ROWS),
+        ("Torvik", scrape_torvik, "torvik.csv", TORVIK_MIN_ROWS),
     ):
         try:
             save(scrape(), path, min_rows)
