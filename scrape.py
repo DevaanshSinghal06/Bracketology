@@ -19,7 +19,7 @@ import pandas as pd
 SEASON = 2027
 TIMEOUT = 30
 KENPOM_URL = "https://kenpom.com"
-TEAMSHEETS_URL = "https://www.warrennolan.com/basketball/{SEASON}/net-teamsheets-plus"
+TEAMSHEETS_URL = f"https://www.warrennolan.com/basketball/{SEASON}/net-teamsheets-plus"
 NET_URL = "https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-net-rankings"
 KENPOM_MIN_ROWS = 360      # Division I has 365 teams; allow a little slack
 TEAMSHEETS_MIN_ROWS = 100  # the page lists about 125 teams
