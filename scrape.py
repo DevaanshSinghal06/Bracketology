@@ -24,7 +24,7 @@ NET_URL = "https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-
 KENPOM_MIN_ROWS = 360      # Division I has 365 teams; allow a little slack
 TEAMSHEETS_MIN_ROWS = 100  # the page lists about 125 teams
 NET_MIN_ROWS = 360
-TORVIK_URL = "https://barttorvik.com/"
+TORVIK_FILE = "torvik.html"  # the T-Rank page, saved from a browser on bracket days
 TORVIK_MIN_ROWS = 360
 TORVIK_COLUMNS = ["Rank", "Team", "Conf", "W", "L", "AdjOE", "AdjDE", "Barthag", "WAB"]
 
@@ -227,12 +227,20 @@ def parse_torvik(html):
 
 
 def scrape_torvik():
-    response = requests.get(TORVIK_URL, timeout=TIMEOUT)
-    response.raise_for_status()
-    try:
-        return parse_torvik(response.text)
-    except Exception as error:
-        raise ValueError(f"{error}; page was {describe(response)}") from None
+    """Read the saved Torvik page from the repo. Returns None when there is nothing new."""
+    if not os.path.exists(TORVIK_FILE):
+        print(f"No {TORVIK_FILE} in the repo, skipped Torvik.")
+        return None
+    with open(TORVIK_FILE, encoding="utf-8", errors="replace") as page:
+        df = parse_torvik(page.read())
+    if os.path.exists("torvik.csv"):
+        # Compare as text so the timestamp only moves when the numbers do.
+        old = pd.read_csv("torvik.csv", dtype=str).drop(columns="scraped_at", errors="ignore")
+        new = pd.read_csv(StringIO(df.to_csv(index=False)), dtype=str)
+        if old.equals(new):
+            print(f"{TORVIK_FILE} has not changed, kept torvik.csv.")
+            return None
+    return df
 
 def main():
     failed = False
@@ -243,7 +251,9 @@ def main():
         ("Torvik", scrape_torvik, "torvik.csv", TORVIK_MIN_ROWS),
     ):
         try:
-            save(scrape(), path, min_rows)
+            df = scrape()
+            if df is not None:
+                save(df, path, min_rows)
         except Exception as error:  # keep the old file and report
             failed = True
             print(f"{name} failed, kept the previous {path}: {error}", file=sys.stderr)
