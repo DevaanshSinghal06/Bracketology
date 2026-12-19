@@ -1,0 +1,77 @@
+overall,line,team,conf,bid,game,w,l,final_rank,score,net
+1,1,Illinois,Big Ten,auto,,10,1,1,2.0461,1
+2,1,Houston,Big 12,auto,,11,1,2,1.9921,2
+3,1,Vanderbilt,SEC,auto,,12,0,3,1.9065,3
+4,1,Kansas,Big 12,at-large,,9,2,4,1.8745,7
+5,2,Texas,SEC,at-large,,12,0,5,1.8515,6
+6,2,Arizona,Big 12,at-large,,9,2,6,1.8678,9
+7,2,Indiana,Big Ten,at-large,,13,0,7,1.8166,8
+8,2,LSU,SEC,at-large,,11,0,8,1.8068,4
+9,3,Duke,ACC,auto,,10,2,9,1.7773,14
+10,3,Florida,SEC,at-large,,10,2,10,1.786,20
+11,3,Virginia,ACC,at-large,,11,1,11,1.7377,17
+12,3,UCLA,Big Ten,at-large,,10,1,12,1.727,15
+13,4,USC,Big Ten,at-large,,11,1,13,1.7264,16
+14,4,Utah St.,Pac-12,auto,,10,1,14,1.721,5
+15,4,Nebraska,Big Ten,at-large,,11,1,15,1.736,13
+16,4,Michigan St.,Big Ten,at-large,,10,1,16,1.6955,26
+17,5,West Virginia,Big 12,at-large,,10,2,17,1.705,10
+18,5,St. John's,Big East,auto,,10,2,18,1.6891,18
+19,5,Mississippi,SEC,at-large,,10,1,19,1.6494,19
+20,5,Miami FL,ACC,at-large,,10,3,20,1.6293,12
+21,6,Texas Tech,Big 12,at-large,,9,2,21,1.6149,11
+22,6,Texas A&M,SEC,at-large,,11,1,22,1.6116,27
+23,6,Connecticut,Big East,at-large,,8,3,23,1.6173,21
+24,6,BYU,Big 12,at-large,,10,2,24,1.5603,22
+25,7,Louisville,ACC,at-large,,8,4,25,1.508,40
+26,7,Pittsburgh,ACC,at-large,,12,1,26,1.498,33
+27,7,TCU,Big 12,at-large,,9,2,27,1.4858,28
+28,7,Iowa St.,Big 12,at-large,,9,3,28,1.4803,30
+29,8,Cincinnati,Big 12,at-large,,10,1,29,1.4999,31
+30,8,Creighton,Big East,at-large,,9,3,30,1.4428,48
+31,8,Tennessee,SEC,at-large,,9,3,31,1.4345,45
+32,8,Alabama,SEC,at-large,,8,4,32,1.4627,35
+33,9,Auburn,SEC,at-large,,8,3,33,1.4284,24
+34,9,Seton Hall,Big East,at-large,,11,1,34,1.4051,44
+35,9,Gonzaga,Pac-12,at-large,,6,4,35,1.3992,29
+36,9,Oklahoma St.,Big 12,at-large,,9,3,36,1.4218,25
+37,10,High Point,Big South,auto,,12,1,37,1.3461,55
+38,10,Grand Canyon,Mountain West,auto,,10,2,38,1.3427,56
+39,10,Baylor,Big 12,at-large,,7,3,39,1.3608,34
+40,10,Kentucky,SEC,at-large,,8,3,40,1.3363,47
+41,11,Notre Dame,ACC,at-large,1,10,3,41,1.3315,36
+42,11,San Diego St.,Pac-12,at-large,1,8,2,42,1.3297,32
+43,11,Arkansas,SEC,at-large,2,8,3,43,1.3121,49
+44,11,Marquette,Big East,at-large,2,8,4,44,1.3365,23
+45,12,SMU,ACC,at-large,3,10,2,45,1.2863,43
+46,11,Wichita St.,American,auto,,9,2,46,1.2938,41
+47,12,Minnesota,Big Ten,at-large,3,8,4,47,1.2695,37
+48,12,Oregon St.,Pac-12,at-large,4,13,0,48,1.2749,42
+49,12,Virginia Tech,ACC,at-large,4,9,3,49,1.2464,51
+50,11,Murray St.,MVC,auto,,12,1,50,1.2543,46
+51,12,Michigan,Big Ten,at-large,5,7,5,51,1.2339,67
+52,12,N.C. State,ACC,at-large,5,9,3,52,1.2244,53
+53,12,North Carolina,ACC,at-large,6,8,3,53,1.2458,64
+54,12,Xavier,Big East,at-large,6,9,3,54,1.2123,60
+55,13,VCU,Atlantic 10,auto,,9,2,57,1.1947,68
+56,13,Saint Mary's,WCC,auto,,9,4,59,1.1725,54
+57,13,UC Santa Barbara,Big West,auto,,8,1,74,0.9986,61
+58,13,Tennessee Tech,SoCon,auto,,7,3,88,0.8214,83
+59,14,UNC Wilmington,CAA,auto,,9,1,89,0.777,113
+60,14,McNeese St.,Southland,auto,,7,2,92,0.761,105
+61,14,Central Arkansas,UAC,auto,,5,4,100,0.7108,106
+62,14,Western Kentucky,CUSA,auto,,6,4,102,0.693,96
+63,15,Miami OH,MAC,auto,,7,2,104,0.6632,109
+64,15,Wright St.,Horizon,auto,,7,3,109,0.6344,88
+65,15,Old Dominion,Sun Belt,auto,7,7,4,111,0.5408,115
+66,15,Siena,Metro,auto,7,10,3,114,0.4834,132
+67,15,Portland St.,Big Sky,auto,8,5,4,129,0.3258,138
+68,15,Tennessee St.,OVC,auto,8,3,4,139,0.2332,147
+69,16,Penn,Ivy League,auto,9,6,4,141,0.2269,141
+70,16,Oral Roberts,Summit League,auto,9,4,5,155,0.0853,159
+71,16,Queens,ASUN,auto,10,7,7,157,0.0751,179
+72,16,Boston University,Patriot,auto,10,7,4,164,0.027,149
+73,16,Fairleigh Dickinson,NEC,auto,11,6,4,181,-0.1273,218
+74,16,Howard,MEAC,auto,11,6,6,211,-0.3146,215
+75,16,UMass Lowell,America East,auto,12,6,6,215,-0.3428,197
+76,16,Bethune Cookman,SWAC,auto,12,0,10,221,-0.3928,205
