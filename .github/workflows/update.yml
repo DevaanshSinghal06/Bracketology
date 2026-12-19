@@ -40,6 +40,10 @@ jobs:
         if: always()
         run: python rank.py
 
+      - name: Apply tiebreakers
+        if: always()
+        run: python tiebreak.py
+
       - name: Save CSVs to GitHub
         if: always()   # publish whatever scraped, even if one source failed
         run: |
