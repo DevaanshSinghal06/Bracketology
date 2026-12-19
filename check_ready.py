@@ -3,6 +3,12 @@
 Reads teams.csv and compares each team's win-loss record across Torvik,
 KenPom and the NET. Torvik and KenPom count every game; the NET page lists
 Division I games and non-Division I games separately, so the two are added.
+
+The test is strict: one team with different records means NOT READY. A
+source's known mistake can be listed in exceptions.csv, which adds the stated
+wins and losses to that source's record for that team before comparing. The
+team is still checked, so a real missing game still shows up.
+
 This only reports. It never stops the workflow.
 """
 import sys
@@ -13,23 +19,37 @@ SHOWN = 12  # how many differing teams to list per comparison
 
 
 def main():
-    teams = pd.read_csv("teams.csv")
+    teams = pd.read_csv("teams.csv").set_index("team")
     records = {
-        "Torvik": (teams["torvik_w"], teams["torvik_l"]),
-        "KenPom": (teams["kenpom_w"], teams["kenpom_l"]),
-        "NET": (teams["w"] + teams["nondiv1_w"], teams["l"] + teams["nondiv1_l"]),
+        "Torvik": teams[["torvik_w", "torvik_l"]].copy(),
+        "KenPom": teams[["kenpom_w", "kenpom_l"]].copy(),
+        "NET": pd.DataFrame({
+            "w": teams["w"] + teams["nondiv1_w"],
+            "l": teams["l"] + teams["nondiv1_l"],
+        }),
     }
+    for record in records.values():
+        record.columns = ["w", "l"]
     for source, column in (("Torvik", "torvik_at"), ("KenPom", "kenpom_at"), ("NET", "net_at")):
         print(f"{source} data collected: {teams[column].max()}")
 
+    exceptions = pd.read_csv("exceptions.csv")
+    for row in exceptions.itertuples():
+        if row.source not in records or row.team not in teams.index:
+            print(f"exceptions.csv: skipped '{row.team}' / '{row.source}', not a known team and source.")
+            continue
+        records[row.source].loc[row.team, "w"] += row.wins
+        records[row.source].loc[row.team, "l"] += row.losses
+        print(f"Exception applied: {row.team}, {row.source} {row.wins:+d} wins {row.losses:+d} losses ({row.reason})")
+
     differing = set()
     for first, second in (("Torvik", "KenPom"), ("Torvik", "NET"), ("KenPom", "NET")):
-        (w1, l1), (w2, l2) = records[first], records[second]
-        rows = teams[(w1 != w2) | (l1 != l2)]
-        differing.update(rows["team"])
+        a, b = records[first], records[second]
+        rows = a.index[(a["w"] != b["w"]) | (a["l"] != b["l"])]
+        differing.update(rows)
         print(f"{first} vs {second}: {len(rows)} team(s) differ.")
-        for i in rows.index[:SHOWN]:
-            print(f"  {teams['team'][i]}: {first} {w1[i]}-{l1[i]}, {second} {w2[i]}-{l2[i]}")
+        for team in rows[:SHOWN]:
+            print(f"  {team}: {first} {a['w'][team]}-{a['l'][team]}, {second} {b['w'][team]}-{b['l'][team]}")
         if len(rows) > SHOWN:
             print(f"  ...and {len(rows) - SHOWN} more.")
 
