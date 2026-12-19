@@ -52,6 +52,14 @@ jobs:
         if: always()
         run: python at_large.py
 
+      - name: Place the bracket
+        if: always()
+        run: python place.py
+
+      - name: Check the bracket
+        if: always()
+        run: python check_bracket.py
+
       - name: Seed the field
         if: always()
         run: python seeds.py
@@ -62,6 +70,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -- *.csv   # every CSV that exists
+          if [ -f bracket.json ]; then git add bracket.json; fi
           if git diff --cached --quiet; then
             echo "No changes to save."
           else
