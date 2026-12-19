@@ -44,6 +44,18 @@ jobs:
         if: always()
         run: python tiebreak.py
 
+      - name: Automatic bids
+        if: always()
+        run: python auto_bids.py
+
+      - name: At-large bids
+        if: always()
+        run: python at_large.py
+        
+      - name: Seed the field
+        if: always()
+        run: python seeds.py
+
       - name: Save CSVs to GitHub
         if: always()   # publish whatever scraped, even if one source failed
         run: |
