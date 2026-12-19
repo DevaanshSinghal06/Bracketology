@@ -52,6 +52,10 @@ jobs:
         if: always()
         run: python at_large.py
 
+      - name: Seed the field
+        if: always()
+        run: python seeds.py
+
       - name: Place the bracket
         if: always()
         run: python place.py
@@ -59,10 +63,6 @@ jobs:
       - name: Check the bracket
         if: always()
         run: python check_bracket.py
-
-      - name: Seed the field
-        if: always()
-        run: python seeds.py
 
       - name: Save CSVs to GitHub
         if: always()   # publish whatever scraped, even if one source failed
