@@ -9,8 +9,10 @@ source's known mistake can be listed in exceptions.csv, which adds the stated
 wins and losses to that source's record for that team before comparing. The
 team is still checked, so a real missing game still shows up.
 
-This only reports. It never stops the workflow.
+This only reports. It never stops the workflow. The verdict is also saved in
+ready.json so the bracket page can show it.
 """
+import json
 import sys
 
 import pandas as pd
@@ -30,8 +32,10 @@ def main():
     }
     for record in records.values():
         record.columns = ["w", "l"]
+    collected = {}
     for source, column in (("Torvik", "torvik_at"), ("KenPom", "kenpom_at"), ("NET", "net_at")):
-        print(f"{source} data collected: {teams[column].max()}")
+        collected[source] = teams[column].max()
+        print(f"{source} data collected: {collected[source]}")
 
     exceptions = pd.read_csv("exceptions.csv")
     for row in exceptions.itertuples():
@@ -52,6 +56,9 @@ def main():
             print(f"  {team}: {first} {a['w'][team]}-{a['l'][team]}, {second} {b['w'][team]}-{b['l'][team]}")
         if len(rows) > SHOWN:
             print(f"  ...and {len(rows) - SHOWN} more.")
+
+    with open("ready.json", "w") as handle:
+        json.dump({"ready": not differing, "differing": len(differing), "collected": collected}, handle, indent=1)
 
     if differing:
         print(f"Rule 12: NOT READY. {len(differing)} team(s) have different records across sources.")
