@@ -36,6 +36,10 @@ jobs:
         if: always()
         run: python check_ready.py
 
+      - name: Rank teams
+        if: always()
+        run: python rank.py
+
       - name: Save CSVs to GitHub
         if: always()   # publish whatever scraped, even if one source failed
         run: |
