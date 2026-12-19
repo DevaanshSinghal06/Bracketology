@@ -205,3 +205,26 @@ fetch(DATA_FILE)
   .catch((error) => {
     document.getElementById("bracket").textContent = error.message;
   });
+
+// Rule 12: say plainly whether the sources agreed when this bracket was built.
+function showStatus(report) {
+  const status = document.getElementById("status");
+  const dates = Object.entries(report.collected)
+    .map(([source, stamp]) => source + " " + longDate(stamp))
+    .join(", ");
+  if (report.ready) {
+    status.className = "ready";
+    status.textContent =
+      "Official bracket. Torvik, KenPom and the NET show the same record for every team. Data: " + dates + ".";
+  } else {
+    status.className = "not-ready";
+    status.textContent =
+      "Not an official bracket. The sources show different records for " + report.differing +
+      " teams, so they do not reflect the same games (Rule 12). Data: " + dates + ".";
+  }
+}
+
+fetch("ready.json")
+  .then((response) => (response.ok ? response.json() : null))
+  .then((report) => { if (report) showStatus(report); })
+  .catch(() => {});
