@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19 22:09 UTC",
+ "built": "2026-12-19 22:13 UTC",
  "trade": "the last Opening Round game on the 11 line traded places with the first on the 12 line",
  "notes": [
   "Lines 9 and 15 were re-placed together to clear a conflict."
@@ -226,10 +226,10 @@
       "name": "Kentucky",
       "conf": "SEC",
       "record": "8-3",
-      "overall": 40,
+      "overall": 37,
       "bid": "at-large",
       "net": 47,
-      "power": 45,
+      "power": 42,
       "resume": 36,
       "quad1": "1-2",
       "roadNeutral": "1-2"
@@ -240,10 +240,10 @@
       "name": "Murray St.",
       "conf": "MVC",
       "record": "12-1",
-      "overall": 50,
+      "overall": 51,
       "bid": "auto",
       "net": 46,
-      "power": 60,
+      "power": 61,
       "resume": 41,
       "quad1": "0-0",
       "roadNeutral": "5-1"
@@ -257,7 +257,7 @@
       "overall": 53,
       "bid": "at-large",
       "net": 64,
-      "power": 46,
+      "power": 52,
       "resume": 44,
       "quad1": "0-1",
       "roadNeutral": "2-1"
@@ -269,7 +269,7 @@
       "overall": 54,
       "bid": "at-large",
       "net": 60,
-      "power": 49,
+      "power": 48,
       "resume": 52,
       "quad1": "2-2",
       "roadNeutral": "2-2"
@@ -491,7 +491,7 @@
       "overall": 26,
       "bid": "at-large",
       "net": 33,
-      "power": 52,
+      "power": 51,
       "resume": 10,
       "quad1": "1-1",
       "roadNeutral": "5-0"
@@ -530,10 +530,10 @@
       "name": "Grand Canyon",
       "conf": "Mountain West",
       "record": "10-2",
-      "overall": 38,
+      "overall": 39,
       "bid": "auto",
       "net": 56,
-      "power": 50,
+      "power": 49,
       "resume": 27,
       "quad1": "1-2",
       "roadNeutral": "3-2"
@@ -559,7 +559,7 @@
       "overall": 47,
       "bid": "at-large",
       "net": 37,
-      "power": 47,
+      "power": 46,
       "resume": 49,
       "quad1": "2-3",
       "roadNeutral": "3-3"
@@ -570,7 +570,7 @@
       "name": "Michigan",
       "conf": "Big Ten",
       "record": "7-5",
-      "overall": 51,
+      "overall": 50,
       "bid": "at-large",
       "net": 67,
       "power": 38,
@@ -819,7 +819,7 @@
       "overall": 25,
       "bid": "at-large",
       "net": 40,
-      "power": 28,
+      "power": 27,
       "resume": 28,
       "quad1": "4-3",
       "roadNeutral": "4-3"
@@ -847,7 +847,7 @@
       "overall": 34,
       "bid": "at-large",
       "net": 44,
-      "power": 59,
+      "power": 60,
       "resume": 21,
       "quad1": "1-1",
       "roadNeutral": "4-1"
@@ -858,7 +858,7 @@
       "name": "Baylor",
       "conf": "Big 12",
       "record": "7-3",
-      "overall": 39,
+      "overall": 40,
       "bid": "at-large",
       "net": 34,
       "power": 34,
@@ -887,7 +887,7 @@
       "overall": 42,
       "bid": "at-large",
       "net": 32,
-      "power": 44,
+      "power": 45,
       "resume": 42,
       "quad1": "0-2",
       "roadNeutral": "3-2"
@@ -913,7 +913,7 @@
       "overall": 49,
       "bid": "at-large",
       "net": 51,
-      "power": 43,
+      "power": 44,
       "resume": 55,
       "quad1": "1-3",
       "roadNeutral": "2-2"
@@ -1093,7 +1093,7 @@
       "overall": 13,
       "bid": "at-large",
       "net": 16,
-      "power": 27,
+      "power": 28,
       "resume": 4,
       "quad1": "3-1",
       "roadNeutral": "6-1"
@@ -1174,7 +1174,7 @@
       "name": "High Point",
       "conf": "Big South",
       "record": "12-1",
-      "overall": 37,
+      "overall": 38,
       "bid": "auto",
       "net": 55,
       "power": 58,
@@ -1191,7 +1191,7 @@
       "overall": 46,
       "bid": "auto",
       "net": 41,
-      "power": 62,
+      "power": 59,
       "resume": 38,
       "quad1": "1-1",
       "roadNeutral": "2-2"
