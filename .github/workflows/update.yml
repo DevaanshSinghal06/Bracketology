@@ -32,6 +32,10 @@ jobs:
         if: always()
         run: python merge.py
 
+      - name: Rule 12 report
+        if: always()
+        run: python check_ready.py
+
       - name: Save CSVs to GitHub
         if: always()   # publish whatever scraped, even if one source failed
         run: |
