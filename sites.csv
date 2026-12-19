@@ -1,0 +1,16 @@
+stage,name,city,venue,days,lat,lon
+opening,Dayton,Dayton,UD Arena,Tue/Wed,39.73,-84.20
+opening,Wichita,Wichita,InTrust Bank Arena,Tue/Wed,37.68,-97.33
+first,Pittsburgh,Pittsburgh,PPG Paints Arena,Thu/Sat,40.44,-79.99
+first,Omaha,Omaha,CHI Health Center,Thu/Sat,41.26,-95.93
+first,Fort Worth,Fort Worth,Ariat Arena,Thu/Sat,32.74,-97.37
+first,Spokane,Spokane,Numerica Veterans Arena,Thu/Sat,47.66,-117.42
+first,Charlotte,Charlotte,Spectrum Center,Fri/Sun,35.23,-80.84
+first,Minneapolis,Minneapolis,Target Center,Fri/Sun,44.98,-93.28
+first,Louisville,Louisville,KFC Yum! Center,Fri/Sun,38.26,-85.75
+first,Sacramento,Sacramento,Golden 1 Center,Fri/Sun,38.58,-121.50
+regional,South,San Antonio,Frost Bank Center,Thu/Sat,29.43,-98.44
+regional,West,Los Angeles,Crypto.com Arena,Thu/Sat,34.04,-118.27
+regional,Midwest,Kansas City,T-Mobile Center,Fri/Sun,39.10,-94.58
+regional,East,New York,Madison Square Garden,Fri/Sun,40.75,-73.99
+final,Final Four,Detroit,Ford Field,Sat/Mon,42.34,-83.05
