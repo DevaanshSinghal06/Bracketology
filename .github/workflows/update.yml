@@ -51,7 +51,7 @@ jobs:
       - name: At-large bids
         if: always()
         run: python at_large.py
-        
+
       - name: Seed the field
         if: always()
         run: python seeds.py
@@ -73,3 +73,7 @@ jobs:
       - name: Check team names
         if: always()
         run: python check_names.py
+
+      - name: Check places
+        if: always()
+        run: python check_places.py
