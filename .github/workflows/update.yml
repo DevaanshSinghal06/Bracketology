@@ -70,7 +70,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -- *.csv   # every CSV that exists
-          if [ -f bracket.json ]; then git add bracket.json; fi
+          for f in bracket.json ready.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "No changes to save."
           else
