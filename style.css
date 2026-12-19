@@ -4,7 +4,9 @@
 
 body {
   font-family: Arial, sans-serif;
-  margin: 24px;
+  max-width: 1392px;
+  margin: 24px auto;
+  padding: 0 24px;
   background: #f3f5f7;
   color: #141b24;
 }
