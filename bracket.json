@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19 22:13 UTC",
+ "built": "2026-12-19 22:57 UTC",
  "trade": "the last Opening Round game on the 11 line traded places with the first on the 12 line",
  "notes": [
   "Lines 9 and 15 were re-placed together to clear a conflict."
@@ -17,8 +17,8 @@
   "Mountain West": 1,
   "American": 1,
   "MVC": 1,
-  "Atlantic 10": 1,
   "WCC": 1,
+  "Atlantic 10": 1,
   "Big West": 1,
   "SoCon": 1,
   "CAA": 1,
@@ -47,7 +47,7 @@
    "venue": "Madison Square Garden",
    "days": "Fri/Sun",
    "topSeedRank": 3,
-   "balance": 35,
+   "balance": 34,
    "pods": [
     {
      "seeds": [
@@ -139,30 +139,30 @@
     ],
     "4": [
      {
+      "name": "West Virginia",
+      "conf": "Big 12",
+      "record": "10-2",
+      "overall": 15,
+      "bid": "at-large",
+      "net": 10,
+      "power": 15,
+      "resume": 18,
+      "quad1": "2-2",
+      "roadNeutral": "3-2"
+     }
+    ],
+    "5": [
+     {
       "name": "Michigan St.",
       "conf": "Big Ten",
       "record": "10-1",
-      "overall": 16,
+      "overall": 17,
       "bid": "at-large",
       "net": 26,
       "power": 20,
       "resume": 13,
       "quad1": "2-1",
       "roadNeutral": "3-1"
-     }
-    ],
-    "5": [
-     {
-      "name": "West Virginia",
-      "conf": "Big 12",
-      "record": "10-2",
-      "overall": 17,
-      "bid": "at-large",
-      "net": 10,
-      "power": 17,
-      "resume": 18,
-      "quad1": "2-2",
-      "roadNeutral": "3-2"
      }
     ],
     "6": [
@@ -187,7 +187,7 @@
       "overall": 28,
       "bid": "at-large",
       "net": 30,
-      "power": 16,
+      "power": 17,
       "resume": 51,
       "quad1": "2-2",
       "roadNeutral": "3-3"
@@ -243,7 +243,7 @@
       "overall": 51,
       "bid": "auto",
       "net": 46,
-      "power": 61,
+      "power": 62,
       "resume": 41,
       "quad1": "0-0",
       "roadNeutral": "5-1"
@@ -280,10 +280,10 @@
       "name": "VCU",
       "conf": "Atlantic 10",
       "record": "9-2",
-      "overall": 55,
+      "overall": 56,
       "bid": "auto",
       "net": 68,
-      "power": 53,
+      "power": 54,
       "resume": 50,
       "quad1": "0-1",
       "roadNeutral": "4-2"
@@ -325,7 +325,7 @@
       "overall": 69,
       "bid": "auto",
       "net": 141,
-      "power": 136,
+      "power": 135,
       "resume": 145,
       "quad1": "0-1",
       "roadNeutral": "3-3"
@@ -337,7 +337,7 @@
       "overall": 70,
       "bid": "auto",
       "net": 159,
-      "power": 207,
+      "power": 206,
       "resume": 131,
       "quad1": "0-3",
       "roadNeutral": "1-5"
@@ -596,7 +596,7 @@
       "name": "Saint Mary's",
       "conf": "WCC",
       "record": "9-4",
-      "overall": 56,
+      "overall": 55,
       "bid": "auto",
       "net": 54,
       "power": 57,
@@ -679,7 +679,7 @@
    "venue": "Frost Bank Center",
    "days": "Thu/Sat",
    "topSeedRank": 2,
-   "balance": 34,
+   "balance": 35,
    "pods": [
     {
      "seeds": [
@@ -774,7 +774,7 @@
       "name": "Nebraska",
       "conf": "Big Ten",
       "record": "11-1",
-      "overall": 15,
+      "overall": 16,
       "bid": "at-large",
       "net": 13,
       "power": 14,
@@ -791,7 +791,7 @@
       "overall": 18,
       "bid": "auto",
       "net": 18,
-      "power": 15,
+      "power": 16,
       "resume": 19,
       "quad1": "2-2",
       "roadNeutral": "2-2"
@@ -875,7 +875,7 @@
       "overall": 41,
       "bid": "at-large",
       "net": 36,
-      "power": 54,
+      "power": 53,
       "resume": 35,
       "quad1": "1-3",
       "roadNeutral": "3-1"
@@ -1457,10 +1457,10 @@
    "Iowa",
    "Ohio St.",
    "Syracuse",
-   "Georgia"
+   "Memphis"
   ],
   "nextFourOut": [
-   "Memphis",
+   "Georgia",
    "Villanova",
    "Providence",
    "Texas St."
