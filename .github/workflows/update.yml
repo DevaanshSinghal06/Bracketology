@@ -41,3 +41,7 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - name: Check team names
+        if: always()
+        run: python check_names.py
