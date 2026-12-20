@@ -1,17 +1,19 @@
 {
- "built": "2026-12-20 04:57 UTC",
- "trade": "the last Opening Round game on the 11 line traded places with the first on the 12 line",
- "notes": [
-  "Lines 14 and 15 were re-placed together to clear a conflict."
+ "built": "2026-12-20 14:31 UTC",
+ "trade": "Texas A&M moved up to the 5 line and Miami FL down to the 6 line",
+ "notes": [],
+ "relaxed": [
+  "Baylor: possible second-round same-conference game (Big 12)",
+  "SMU: possible second-round same-conference game (ACC)",
+  "Virginia Tech: possible second-round same-conference game (Big Ten)"
  ],
- "relaxed": [],
  "seriousProblems": 0,
  "bids": {
   "Big 12": 11,
   "SEC": 11,
   "ACC": 10,
-  "Big Ten": 8,
-  "Big East": 6,
+  "Big Ten": 9,
+  "Big East": 5,
   "Pac-12": 4,
   "Big South": 1,
   "Mountain West": 1,
@@ -21,13 +23,13 @@
   "Atlantic 10": 1,
   "Big West": 1,
   "SoCon": 1,
+  "MAC": 1,
   "CAA": 1,
   "Southland": 1,
   "UAC": 1,
   "CUSA": 1,
-  "MAC": 1,
-  "Horizon": 1,
   "Sun Belt": 1,
+  "Horizon": 1,
   "Metro": 1,
   "Big Sky": 1,
   "OVC": 1,
@@ -36,8 +38,8 @@
   "Summit League": 1,
   "Patriot": 1,
   "NEC": 1,
-  "MEAC": 1,
   "America East": 1,
+  "MEAC": 1,
   "SWAC": 1
  },
  "regions": [
@@ -47,7 +49,7 @@
    "venue": "Madison Square Garden",
    "days": "Fri/Sun",
    "topSeedRank": 3,
-   "balance": 34,
+   "balance": 35,
    "pods": [
     {
      "seeds": [
@@ -104,7 +106,7 @@
       "bid": "auto",
       "net": 3,
       "power": 4,
-      "resume": 6,
+      "resume": 7,
       "quad1": "3-0",
       "roadNeutral": "3-0"
      }
@@ -114,12 +116,12 @@
       "name": "Indiana",
       "conf": "Big Ten",
       "record": "13-0",
-      "overall": 7,
+      "overall": 8,
       "bid": "at-large",
       "net": 8,
-      "power": 13,
+      "power": 12,
       "resume": 5,
-      "quad1": "3-0",
+      "quad1": "2-0",
       "roadNeutral": "3-0"
      }
     ],
@@ -130,9 +132,9 @@
       "record": "10-2",
       "overall": 9,
       "bid": "auto",
-      "net": 14,
+      "net": 17,
       "power": 6,
-      "resume": 17,
+      "resume": 16,
       "quad1": "2-2",
       "roadNeutral": "4-1"
      }
@@ -141,42 +143,42 @@
      {
       "name": "West Virginia",
       "conf": "Big 12",
-      "record": "10-2",
+      "record": "11-2",
       "overall": 15,
       "bid": "at-large",
-      "net": 10,
-      "power": 15,
-      "resume": 18,
+      "net": 7,
+      "power": 14,
+      "resume": 19,
       "quad1": "2-2",
-      "roadNeutral": "3-2"
+      "roadNeutral": "4-2"
      }
     ],
     "5": [
      {
-      "name": "Michigan St.",
+      "name": "Nebraska",
       "conf": "Big Ten",
-      "record": "10-1",
+      "record": "11-1",
       "overall": 17,
       "bid": "at-large",
-      "net": 26,
-      "power": 20,
-      "resume": 13,
-      "quad1": "2-1",
-      "roadNeutral": "3-1"
+      "net": 15,
+      "power": 16,
+      "resume": 14,
+      "quad1": "1-0",
+      "roadNeutral": "6-0"
      }
     ],
     "6": [
      {
-      "name": "Texas A&M",
-      "conf": "SEC",
-      "record": "11-1",
-      "overall": 22,
+      "name": "Connecticut",
+      "conf": "Big East",
+      "record": "8-3",
+      "overall": 23,
       "bid": "at-large",
-      "net": 27,
-      "power": 30,
-      "resume": 15,
-      "quad1": "3-0",
-      "roadNeutral": "3-1"
+      "net": 20,
+      "power": 11,
+      "resume": 31,
+      "quad1": "1-3",
+      "roadNeutral": "1-3"
      }
     ],
     "7": [
@@ -184,10 +186,10 @@
       "name": "Iowa St.",
       "conf": "Big 12",
       "record": "9-3",
-      "overall": 28,
+      "overall": 27,
       "bid": "at-large",
-      "net": 30,
-      "power": 17,
+      "net": 27,
+      "power": 18,
       "resume": 51,
       "quad1": "2-2",
       "roadNeutral": "3-3"
@@ -195,58 +197,58 @@
     ],
     "8": [
      {
-      "name": "Creighton",
-      "conf": "Big East",
-      "record": "9-3",
-      "overall": 30,
+      "name": "Pittsburgh",
+      "conf": "ACC",
+      "record": "12-1",
+      "overall": 29,
       "bid": "at-large",
-      "net": 48,
-      "power": 39,
-      "resume": 24,
-      "quad1": "4-2",
-      "roadNeutral": "4-2"
+      "net": 37,
+      "power": 51,
+      "resume": 11,
+      "quad1": "1-1",
+      "roadNeutral": "5-0"
      }
     ],
     "9": [
      {
-      "name": "Oklahoma St.",
-      "conf": "Big 12",
-      "record": "9-3",
+      "name": "Gonzaga",
+      "conf": "Pac-12",
+      "record": "6-5",
       "overall": 36,
       "bid": "at-large",
-      "net": 25,
-      "power": 29,
-      "resume": 45,
-      "quad1": "0-2",
-      "roadNeutral": "1-3"
+      "net": 29,
+      "power": 22,
+      "resume": 65,
+      "quad1": "1-5",
+      "roadNeutral": "3-4"
      }
     ],
     "10": [
      {
-      "name": "Kentucky",
+      "name": "Auburn",
       "conf": "SEC",
-      "record": "8-3",
+      "record": "8-4",
       "overall": 37,
       "bid": "at-large",
-      "net": 47,
-      "power": 41,
-      "resume": 36,
-      "quad1": "1-2",
-      "roadNeutral": "1-2"
+      "net": 28,
+      "power": 27,
+      "resume": 61,
+      "quad1": "0-3",
+      "roadNeutral": "3-3"
      }
     ],
     "11": [
      {
-      "name": "Murray St.",
-      "conf": "MVC",
-      "record": "12-1",
-      "overall": 51,
+      "name": "Wichita St.",
+      "conf": "American",
+      "record": "9-2",
+      "overall": 44,
       "bid": "auto",
-      "net": 46,
-      "power": 61,
-      "resume": 41,
-      "quad1": "0-0",
-      "roadNeutral": "5-1"
+      "net": 38,
+      "power": 60,
+      "resume": 39,
+      "quad1": "1-1",
+      "roadNeutral": "2-2"
      }
     ],
     "12": [
@@ -254,24 +256,24 @@
       "name": "Oregon St.",
       "conf": "Pac-12",
       "record": "13-0",
-      "overall": 48,
+      "overall": 51,
       "bid": "at-large",
-      "net": 42,
+      "net": 47,
       "power": 82,
       "resume": 25,
       "quad1": "0-0",
       "roadNeutral": "3-0"
      },
      {
-      "name": "Virginia Tech",
+      "name": "Syracuse",
       "conf": "ACC",
-      "record": "9-3",
-      "overall": 49,
+      "record": "10-2",
+      "overall": 52,
       "bid": "at-large",
-      "net": 51,
-      "power": 44,
-      "resume": 55,
-      "quad1": "1-3",
+      "net": 32,
+      "power": 50,
+      "resume": 52,
+      "quad1": "0-2",
       "roadNeutral": "2-2"
      }
     ],
@@ -279,52 +281,52 @@
      {
       "name": "VCU",
       "conf": "Atlantic 10",
-      "record": "9-2",
+      "record": "9-3",
       "overall": 56,
       "bid": "auto",
-      "net": 68,
+      "net": 73,
       "power": 53,
-      "resume": 50,
-      "quad1": "0-1",
-      "roadNeutral": "4-2"
+      "resume": 56,
+      "quad1": "0-2",
+      "roadNeutral": "4-3"
      }
     ],
     "14": [
      {
       "name": "UNC Wilmington",
       "conf": "CAA",
-      "record": "9-1",
-      "overall": 59,
+      "record": "10-1",
+      "overall": 60,
       "bid": "auto",
-      "net": 113,
-      "power": 106,
-      "resume": 70,
+      "net": 104,
+      "power": 105,
+      "resume": 73,
       "quad1": "0-0",
       "roadNeutral": "4-1"
      }
     ],
     "15": [
      {
-      "name": "Wright St.",
-      "conf": "Horizon",
-      "record": "7-3",
+      "name": "Old Dominion",
+      "conf": "Sun Belt",
+      "record": "8-4",
       "overall": 64,
       "bid": "auto",
-      "net": 88,
-      "power": 104,
-      "resume": 115,
-      "quad1": "0-0",
-      "roadNeutral": "4-3"
+      "net": 103,
+      "power": 127,
+      "resume": 94,
+      "quad1": "0-2",
+      "roadNeutral": "3-4"
      }
     ],
     "16": [
      {
       "name": "Penn",
       "conf": "Ivy League",
-      "record": "6-4",
+      "record": "7-4",
       "overall": 69,
       "bid": "auto",
-      "net": 141,
+      "net": 146,
       "power": 136,
       "resume": 145,
       "quad1": "0-1",
@@ -333,14 +335,14 @@
      {
       "name": "Queens",
       "conf": "ASUN",
-      "record": "7-7",
+      "record": "8-7",
       "overall": 70,
       "bid": "auto",
-      "net": 179,
+      "net": 162,
       "power": 176,
-      "resume": 142,
+      "resume": 141,
       "quad1": "0-5",
-      "roadNeutral": "4-7"
+      "roadNeutral": "5-7"
      }
     ]
    }
@@ -351,7 +353,7 @@
    "venue": "T-Mobile Center",
    "days": "Fri/Sun",
    "topSeedRank": 1,
-   "balance": 31,
+   "balance": 30,
    "pods": [
     {
      "seeds": [
@@ -371,9 +373,9 @@
       4,
       13
      ],
-     "city": "Spokane",
-     "venue": "Numerica Veterans Arena",
-     "days": "Thu/Sat"
+     "city": "Minneapolis",
+     "venue": "Target Center",
+     "days": "Fri/Sun"
     },
     {
      "seeds": [
@@ -408,7 +410,7 @@
       "bid": "auto",
       "net": 1,
       "power": 1,
-      "resume": 7,
+      "resume": 6,
       "quad1": "3-1",
       "roadNeutral": "3-1"
      }
@@ -417,14 +419,14 @@
      {
       "name": "Arizona",
       "conf": "Big 12",
-      "record": "9-2",
+      "record": "10-2",
       "overall": 6,
       "bid": "at-large",
-      "net": 9,
+      "net": 11,
       "power": 5,
       "resume": 8,
       "quad1": "3-2",
-      "roadNeutral": "4-2"
+      "roadNeutral": "5-2"
      }
     ],
     "3": [
@@ -434,36 +436,36 @@
       "record": "10-2",
       "overall": 10,
       "bid": "at-large",
-      "net": 20,
+      "net": 21,
       "power": 7,
-      "resume": 11,
+      "resume": 10,
       "quad1": "3-2",
       "roadNeutral": "6-1"
      }
     ],
     "4": [
      {
-      "name": "Utah St.",
-      "conf": "Pac-12",
-      "record": "10-1",
-      "overall": 14,
-      "bid": "auto",
-      "net": 5,
-      "power": 12,
-      "resume": 22,
-      "quad1": "3-1",
-      "roadNeutral": "3-1"
+      "name": "Virginia",
+      "conf": "ACC",
+      "record": "11-1",
+      "overall": 13,
+      "bid": "at-large",
+      "net": 18,
+      "power": 9,
+      "resume": 17,
+      "quad1": "1-0",
+      "roadNeutral": "4-0"
      }
     ],
     "5": [
      {
       "name": "St. John's",
       "conf": "Big East",
-      "record": "10-2",
+      "record": "11-2",
       "overall": 19,
       "bid": "auto",
-      "net": 18,
-      "power": 16,
+      "net": 19,
+      "power": 17,
       "resume": 20,
       "quad1": "2-2",
       "roadNeutral": "2-2"
@@ -471,152 +473,140 @@
     ],
     "6": [
      {
-      "name": "Connecticut",
-      "conf": "Big East",
-      "record": "8-3",
-      "overall": 23,
+      "name": "Miami FL",
+      "conf": "ACC",
+      "record": "10-3",
+      "overall": 20,
       "bid": "at-large",
-      "net": 21,
-      "power": 11,
-      "resume": 33,
+      "net": 14,
+      "power": 8,
+      "resume": 38,
       "quad1": "1-3",
-      "roadNeutral": "1-3"
+      "roadNeutral": "2-3"
      }
     ],
     "7": [
      {
-      "name": "Pittsburgh",
+      "name": "Louisville",
       "conf": "ACC",
-      "record": "12-1",
+      "record": "9-4",
       "overall": 26,
       "bid": "at-large",
-      "net": 33,
-      "power": 50,
-      "resume": 10,
-      "quad1": "1-1",
-      "roadNeutral": "5-0"
+      "net": 43,
+      "power": 28,
+      "resume": 28,
+      "quad1": "4-3",
+      "roadNeutral": "4-3"
      }
     ],
     "8": [
      {
-      "name": "Cincinnati",
-      "conf": "Big 12",
-      "record": "10-1",
-      "overall": 29,
+      "name": "Tennessee",
+      "conf": "SEC",
+      "record": "9-3",
+      "overall": 31,
       "bid": "at-large",
-      "net": 31,
-      "power": 32,
-      "resume": 29,
-      "quad1": "0-0",
-      "roadNeutral": "3-0"
+      "net": 45,
+      "power": 33,
+      "resume": 32,
+      "quad1": "2-1",
+      "roadNeutral": "2-3"
      }
     ],
     "9": [
      {
-      "name": "Auburn",
-      "conf": "SEC",
-      "record": "8-3",
-      "overall": 33,
+      "name": "Oklahoma St.",
+      "conf": "Big 12",
+      "record": "9-3",
+      "overall": 34,
       "bid": "at-large",
-      "net": 24,
-      "power": 26,
-      "resume": 56,
-      "quad1": "0-3",
-      "roadNeutral": "3-2"
+      "net": 25,
+      "power": 29,
+      "resume": 44,
+      "quad1": "1-2",
+      "roadNeutral": "1-3"
      }
     ],
     "10": [
      {
-      "name": "Grand Canyon",
-      "conf": "Mountain West",
-      "record": "10-2",
-      "overall": 40,
-      "bid": "auto",
-      "net": 56,
-      "power": 48,
-      "resume": 27,
-      "quad1": "1-2",
-      "roadNeutral": "3-2"
+      "name": "Baylor",
+      "conf": "Big 12",
+      "record": "8-3",
+      "overall": 38,
+      "bid": "at-large",
+      "net": 36,
+      "power": 34,
+      "resume": 48,
+      "quad1": "1-3",
+      "roadNeutral": "2-3"
      }
     ],
     "11": [
      {
+      "name": "Murray St.",
+      "conf": "MVC",
+      "record": "13-1",
+      "overall": 46,
+      "bid": "auto",
+      "net": 44,
+      "power": 56,
+      "resume": 41,
+      "quad1": "0-0",
+      "roadNeutral": "6-1"
+     }
+    ],
+    "12": [
+     {
       "name": "SMU",
       "conf": "ACC",
-      "record": "10-2",
+      "record": "11-2",
       "overall": 45,
       "bid": "at-large",
-      "net": 43,
+      "net": 46,
       "power": 66,
       "resume": 37,
       "quad1": "2-2",
-      "roadNeutral": "2-2"
+      "roadNeutral": "3-2"
      },
      {
       "name": "Minnesota",
       "conf": "Big Ten",
       "record": "8-4",
-      "overall": 47,
+      "overall": 48,
       "bid": "at-large",
-      "net": 37,
-      "power": 46,
-      "resume": 49,
+      "net": 42,
+      "power": 47,
+      "resume": 46,
       "quad1": "2-3",
       "roadNeutral": "3-3"
      }
     ],
-    "12": [
-     {
-      "name": "Michigan",
-      "conf": "Big Ten",
-      "record": "7-5",
-      "overall": 50,
-      "bid": "at-large",
-      "net": 67,
-      "power": 38,
-      "resume": 61,
-      "quad1": "2-4",
-      "roadNeutral": "2-5"
-     },
-     {
-      "name": "North Carolina",
-      "conf": "ACC",
-      "record": "8-3",
-      "overall": 52,
-      "bid": "at-large",
-      "net": 64,
-      "power": 51,
-      "resume": 44,
-      "quad1": "0-1",
-      "roadNeutral": "2-1"
-     }
-    ],
     "13": [
      {
-      "name": "Saint Mary's",
-      "conf": "WCC",
-      "record": "9-4",
-      "overall": 55,
+      "name": "Tennessee Tech",
+      "conf": "SoCon",
+      "record": "8-3",
+      "overall": 58,
       "bid": "auto",
-      "net": 54,
-      "power": 57,
-      "resume": 58,
-      "quad1": "1-3",
-      "roadNeutral": "1-4"
+      "net": 62,
+      "power": 107,
+      "resume": 69,
+      "quad1": "0-3",
+      "roadNeutral": "4-3"
      }
     ],
     "14": [
      {
-      "name": "Western Kentucky",
-      "conf": "CUSA",
-      "record": "6-4",
-      "overall": 62,
+      "name": "Miami OH",
+      "conf": "MAC",
+      "record": "8-2",
+      "overall": 59,
       "bid": "auto",
       "net": 96,
-      "power": 100,
-      "resume": 98,
-      "quad1": "0-1",
-      "roadNeutral": "2-4"
+      "power": 109,
+      "resume": 68,
+      "quad1": "0-0",
+      "roadNeutral": "4-2"
      }
     ],
     "15": [
@@ -626,19 +616,19 @@
       "record": "5-4",
       "overall": 67,
       "bid": "auto",
-      "net": 138,
-      "power": 141,
-      "resume": 122,
+      "net": 134,
+      "power": 142,
+      "resume": 120,
       "quad1": "0-1",
       "roadNeutral": "3-3"
      },
      {
       "name": "Tennessee St.",
       "conf": "OVC",
-      "record": "3-4",
+      "record": "4-4",
       "overall": 68,
       "bid": "auto",
-      "net": 147,
+      "net": 144,
       "power": 151,
       "resume": 132,
       "quad1": "0-3",
@@ -649,12 +639,12 @@
      {
       "name": "Oral Roberts",
       "conf": "Summit League",
-      "record": "4-5",
+      "record": "4-6",
       "overall": 71,
       "bid": "auto",
-      "net": 159,
-      "power": 206,
-      "resume": 131,
+      "net": 176,
+      "power": 207,
+      "resume": 133,
       "quad1": "0-3",
       "roadNeutral": "1-5"
      },
@@ -664,7 +654,7 @@
       "record": "7-4",
       "overall": 72,
       "bid": "auto",
-      "net": 149,
+      "net": 150,
       "power": 203,
       "resume": 147,
       "quad1": "0-0",
@@ -721,9 +711,9 @@
       3,
       14
      ],
-     "city": "Sacramento",
-     "venue": "Golden 1 Center",
-     "days": "Fri/Sun"
+     "city": "Spokane",
+     "venue": "Numerica Veterans Arena",
+     "days": "Thu/Sat"
     }
    ],
    "teams": {
@@ -757,114 +747,114 @@
     ],
     "3": [
      {
-      "name": "USC",
+      "name": "UCLA",
       "conf": "Big Ten",
       "record": "11-1",
       "overall": 12,
       "bid": "at-large",
-      "net": 16,
-      "power": 27,
-      "resume": 4,
-      "quad1": "3-1",
-      "roadNeutral": "6-1"
+      "net": 9,
+      "power": 15,
+      "resume": 13,
+      "quad1": "2-0",
+      "roadNeutral": "4-1"
      }
     ],
     "4": [
      {
-      "name": "Nebraska",
+      "name": "Michigan St.",
       "conf": "Big Ten",
       "record": "11-1",
       "overall": 16,
       "bid": "at-large",
-      "net": 13,
-      "power": 14,
-      "resume": 14,
-      "quad1": "1-0",
-      "roadNeutral": "6-0"
+      "net": 24,
+      "power": 20,
+      "resume": 12,
+      "quad1": "2-1",
+      "roadNeutral": "4-1"
      }
     ],
     "5": [
      {
       "name": "Mississippi",
       "conf": "SEC",
-      "record": "10-1",
+      "record": "11-1",
       "overall": 18,
       "bid": "at-large",
-      "net": 19,
-      "power": 23,
-      "resume": 19,
+      "net": 16,
+      "power": 21,
+      "resume": 18,
       "quad1": "2-1",
-      "roadNeutral": "4-1"
+      "roadNeutral": "5-1"
      }
     ],
     "6": [
      {
-      "name": "BYU",
+      "name": "Cincinnati",
       "conf": "Big 12",
-      "record": "10-2",
+      "record": "11-1",
       "overall": 24,
       "bid": "at-large",
-      "net": 22,
-      "power": 25,
-      "resume": 30,
-      "quad1": "0-2",
-      "roadNeutral": "4-1"
+      "net": 31,
+      "power": 31,
+      "resume": 27,
+      "quad1": "0-0",
+      "roadNeutral": "4-0"
      }
     ],
     "7": [
      {
-      "name": "Louisville",
-      "conf": "ACC",
-      "record": "8-4",
+      "name": "BYU",
+      "conf": "Big 12",
+      "record": "10-3",
       "overall": 25,
       "bid": "at-large",
-      "net": 40,
-      "power": 28,
-      "resume": 28,
-      "quad1": "4-3",
-      "roadNeutral": "4-3"
+      "net": 23,
+      "power": 25,
+      "resume": 33,
+      "quad1": "0-3",
+      "roadNeutral": "4-2"
      }
     ],
     "8": [
      {
-      "name": "Alabama",
-      "conf": "SEC",
-      "record": "8-4",
-      "overall": 32,
+      "name": "Creighton",
+      "conf": "Big East",
+      "record": "10-3",
+      "overall": 30,
       "bid": "at-large",
-      "net": 35,
-      "power": 31,
-      "resume": 34,
-      "quad1": "1-4",
-      "roadNeutral": "3-4"
+      "net": 48,
+      "power": 39,
+      "resume": 23,
+      "quad1": "4-2",
+      "roadNeutral": "4-2"
      }
     ],
     "9": [
      {
-      "name": "Gonzaga",
-      "conf": "Pac-12",
-      "record": "6-4",
+      "name": "Kentucky",
+      "conf": "SEC",
+      "record": "9-3",
       "overall": 35,
       "bid": "at-large",
-      "net": 29,
-      "power": 21,
-      "resume": 64,
-      "quad1": "1-4",
-      "roadNeutral": "3-3"
+      "net": 34,
+      "power": 41,
+      "resume": 36,
+      "quad1": "1-2",
+      "roadNeutral": "2-2"
      }
     ],
     "10": [
      {
-      "name": "Baylor",
-      "conf": "Big 12",
-      "record": "7-3",
-      "overall": 38,
-      "bid": "at-large",
-      "net": 34,
-      "power": 34,
-      "resume": 46,
-      "quad1": "1-3",
-      "roadNeutral": "1-3"
+      "name": "Grand Canyon",
+      "conf": "Mountain West",
+      "record": "10-2",
+      "overall": 43,
+      "bid": "auto",
+      "net": 59,
+      "power": 48,
+      "resume": 29,
+      "quad1": "1-2",
+      "roadNeutral": "3-2"
      }
     ],
     "11": [
@@ -872,107 +862,119 @@
       "name": "Notre Dame",
       "conf": "ACC",
       "record": "10-3",
-      "overall": 41,
+      "overall": 42,
       "bid": "at-large",
-      "net": 36,
-      "power": 54,
+      "net": 40,
+      "power": 52,
       "resume": 35,
-      "quad1": "1-3",
+      "quad1": "1-2",
       "roadNeutral": "3-1"
      },
      {
-      "name": "San Diego St.",
-      "conf": "Pac-12",
-      "record": "8-2",
-      "overall": 42,
+      "name": "Arkansas",
+      "conf": "SEC",
+      "record": "8-4",
+      "overall": 47,
       "bid": "at-large",
-      "net": 32,
-      "power": 45,
-      "resume": 42,
-      "quad1": "0-2",
-      "roadNeutral": "3-2"
+      "net": 52,
+      "power": 36,
+      "resume": 55,
+      "quad1": "0-4",
+      "roadNeutral": "1-4"
      }
     ],
     "12": [
      {
-      "name": "N.C. State",
+      "name": "Virginia Tech",
       "conf": "ACC",
-      "record": "9-3",
-      "overall": 53,
+      "record": "10-3",
+      "overall": 49,
       "bid": "at-large",
-      "net": 53,
-      "power": 42,
-      "resume": 63,
-      "quad1": "2-1",
-      "roadNeutral": "2-2"
+      "net": 49,
+      "power": 45,
+      "resume": 54,
+      "quad1": "1-3",
+      "roadNeutral": "3-2"
      },
      {
-      "name": "Xavier",
-      "conf": "Big East",
-      "record": "9-3",
-      "overall": 54,
+      "name": "Michigan",
+      "conf": "Big Ten",
+      "record": "7-5",
+      "overall": 50,
       "bid": "at-large",
-      "net": 60,
-      "power": 52,
-      "resume": 52,
-      "quad1": "2-2",
-      "roadNeutral": "2-2"
+      "net": 64,
+      "power": 38,
+      "resume": 58,
+      "quad1": "2-4",
+      "roadNeutral": "2-5"
      }
     ],
     "13": [
      {
-      "name": "Tennessee Tech",
-      "conf": "SoCon",
-      "record": "7-3",
-      "overall": 58,
+      "name": "UC Santa Barbara",
+      "conf": "Big West",
+      "record": "8-1",
+      "overall": 57,
       "bid": "auto",
-      "net": 83,
-      "power": 110,
-      "resume": 65,
-      "quad1": "0-3",
-      "roadNeutral": "3-3"
+      "net": 57,
+      "power": 83,
+      "resume": 66,
+      "quad1": "0-0",
+      "roadNeutral": "3-1"
      }
     ],
     "14": [
      {
-      "name": "McNeese St.",
-      "conf": "Southland",
-      "record": "7-2",
-      "overall": 60,
+      "name": "Central Arkansas",
+      "conf": "UAC",
+      "record": "6-4",
+      "overall": 62,
       "bid": "auto",
-      "net": 105,
-      "power": 105,
-      "resume": 80,
-      "quad1": "0-1",
-      "roadNeutral": "4-2"
+      "net": 108,
+      "power": 124,
+      "resume": 67,
+      "quad1": "0-4",
+      "roadNeutral": "4-4"
      }
     ],
     "15": [
      {
-      "name": "Miami OH",
-      "conf": "MAC",
-      "record": "7-2",
-      "overall": 63,
+      "name": "Wright St.",
+      "conf": "Horizon",
+      "record": "7-4",
+      "overall": 65,
       "bid": "auto",
-      "net": 109,
-      "power": 112,
-      "resume": 88,
+      "net": 105,
+      "power": 104,
+      "resume": 119,
       "quad1": "0-0",
-      "roadNeutral": "4-2"
+      "roadNeutral": "4-4"
+     },
+     {
+      "name": "Siena",
+      "conf": "Metro",
+      "record": "10-3",
+      "overall": 66,
+      "bid": "auto",
+      "net": 131,
+      "power": 149,
+      "resume": 86,
+      "quad1": "0-2",
+      "roadNeutral": "5-3"
      }
     ],
     "16": [
      {
-      "name": "UMass Lowell",
-      "conf": "America East",
+      "name": "Howard",
+      "conf": "MEAC",
       "record": "6-6",
       "overall": 75,
       "bid": "auto",
-      "net": 197,
-      "power": 233,
-      "resume": 224,
-      "quad1": "0-1",
-      "roadNeutral": "4-5"
+      "net": 212,
+      "power": 201,
+      "resume": 225,
+      "quad1": "0-0",
+      "roadNeutral": "3-4"
      },
      {
       "name": "Bethune Cookman",
@@ -980,7 +982,7 @@
       "record": "0-10",
       "overall": 76,
       "bid": "auto",
-      "net": 205,
+      "net": 204,
       "power": 184,
       "resume": 266,
       "quad1": "0-6",
@@ -1037,8 +1039,8 @@
       3,
       14
      ],
-     "city": "Minneapolis",
-     "venue": "Target Center",
+     "city": "Sacramento",
+     "venue": "Golden 1 Center",
      "days": "Fri/Sun"
     }
    ],
@@ -1047,14 +1049,14 @@
      {
       "name": "Kansas",
       "conf": "Big 12",
-      "record": "9-2",
+      "record": "10-2",
       "overall": 4,
       "bid": "at-large",
-      "net": 7,
+      "net": 10,
       "power": 3,
       "resume": 9,
       "quad1": "3-2",
-      "roadNeutral": "4-2"
+      "roadNeutral": "5-2"
      }
     ],
     "2": [
@@ -1062,7 +1064,7 @@
       "name": "LSU",
       "conf": "SEC",
       "record": "11-0",
-      "overall": 8,
+      "overall": 7,
       "bid": "at-large",
       "net": 4,
       "power": 24,
@@ -1073,44 +1075,44 @@
     ],
     "3": [
      {
-      "name": "Virginia",
-      "conf": "ACC",
-      "record": "11-1",
+      "name": "USC",
+      "conf": "Big Ten",
+      "record": "12-1",
       "overall": 11,
       "bid": "at-large",
-      "net": 17,
-      "power": 9,
-      "resume": 16,
-      "quad1": "2-0",
-      "roadNeutral": "4-0"
+      "net": 12,
+      "power": 26,
+      "resume": 4,
+      "quad1": "3-1",
+      "roadNeutral": "6-1"
      }
     ],
     "4": [
      {
-      "name": "UCLA",
-      "conf": "Big Ten",
-      "record": "10-1",
-      "overall": 13,
-      "bid": "at-large",
-      "net": 15,
-      "power": 18,
-      "resume": 12,
-      "quad1": "2-0",
+      "name": "Utah St.",
+      "conf": "Pac-12",
+      "record": "11-1",
+      "overall": 14,
+      "bid": "auto",
+      "net": 5,
+      "power": 13,
+      "resume": 22,
+      "quad1": "3-1",
       "roadNeutral": "4-1"
      }
     ],
     "5": [
      {
-      "name": "Miami FL",
-      "conf": "ACC",
-      "record": "10-3",
-      "overall": 20,
+      "name": "Texas A&M",
+      "conf": "SEC",
+      "record": "11-1",
+      "overall": 21,
       "bid": "at-large",
-      "net": 12,
-      "power": 8,
-      "resume": 39,
-      "quad1": "1-3",
-      "roadNeutral": "2-3"
+      "net": 26,
+      "power": 30,
+      "resume": 15,
+      "quad1": "3-0",
+      "roadNeutral": "3-1"
      }
     ],
     "6": [
@@ -1118,11 +1120,11 @@
       "name": "Texas Tech",
       "conf": "Big 12",
       "record": "9-2",
-      "overall": 21,
+      "overall": 22,
       "bid": "at-large",
-      "net": 11,
+      "net": 13,
       "power": 19,
-      "resume": 31,
+      "resume": 30,
       "quad1": "2-2",
       "roadNeutral": "2-2"
      }
@@ -1131,10 +1133,10 @@
      {
       "name": "TCU",
       "conf": "Big 12",
-      "record": "9-2",
-      "overall": 27,
+      "record": "10-2",
+      "overall": 28,
       "bid": "at-large",
-      "net": 28,
+      "net": 33,
       "power": 37,
       "resume": 26,
       "quad1": "3-2",
@@ -1143,30 +1145,30 @@
     ],
     "8": [
      {
-      "name": "Tennessee",
+      "name": "Alabama",
       "conf": "SEC",
-      "record": "9-3",
-      "overall": 31,
+      "record": "8-4",
+      "overall": 32,
       "bid": "at-large",
-      "net": 45,
-      "power": 33,
-      "resume": 32,
-      "quad1": "2-1",
-      "roadNeutral": "2-3"
+      "net": 35,
+      "power": 32,
+      "resume": 34,
+      "quad1": "1-4",
+      "roadNeutral": "3-4"
      }
     ],
     "9": [
      {
       "name": "Seton Hall",
       "conf": "Big East",
-      "record": "11-1",
-      "overall": 34,
+      "record": "12-1",
+      "overall": 33,
       "bid": "at-large",
-      "net": 44,
-      "power": 60,
+      "net": 41,
+      "power": 58,
       "resume": 21,
       "quad1": "1-1",
-      "roadNeutral": "4-1"
+      "roadNeutral": "5-1"
      }
     ],
     "10": [
@@ -1174,107 +1176,107 @@
       "name": "High Point",
       "conf": "Big South",
       "record": "12-1",
-      "overall": 39,
+      "overall": 40,
       "bid": "auto",
-      "net": 55,
-      "power": 59,
-      "resume": 23,
+      "net": 54,
+      "power": 62,
+      "resume": 24,
       "quad1": "1-1",
       "roadNeutral": "4-1"
      }
     ],
     "11": [
      {
-      "name": "Wichita St.",
-      "conf": "American",
+      "name": "San Diego St.",
+      "conf": "Pac-12",
       "record": "9-2",
-      "overall": 46,
-      "bid": "auto",
-      "net": 41,
-      "power": 58,
-      "resume": 38,
-      "quad1": "1-1",
-      "roadNeutral": "2-2"
+      "overall": 39,
+      "bid": "at-large",
+      "net": 30,
+      "power": 43,
+      "resume": 42,
+      "quad1": "1-2",
+      "roadNeutral": "4-2"
+     },
+     {
+      "name": "Marquette",
+      "conf": "Big East",
+      "record": "9-4",
+      "overall": 41,
+      "bid": "at-large",
+      "net": 22,
+      "power": 23,
+      "resume": 74,
+      "quad1": "0-3",
+      "roadNeutral": "0-4"
      }
     ],
     "12": [
      {
-      "name": "Marquette",
-      "conf": "Big East",
-      "record": "8-4",
-      "overall": 43,
+      "name": "N.C. State",
+      "conf": "ACC",
+      "record": "9-4",
+      "overall": 53,
       "bid": "at-large",
-      "net": 23,
-      "power": 22,
-      "resume": 74,
-      "quad1": "0-3",
-      "roadNeutral": "0-4"
+      "net": 55,
+      "power": 42,
+      "resume": 63,
+      "quad1": "2-2",
+      "roadNeutral": "2-3"
      },
      {
-      "name": "Arkansas",
-      "conf": "SEC",
-      "record": "8-3",
-      "overall": 44,
+      "name": "Iowa",
+      "conf": "Big Ten",
+      "record": "8-4",
+      "overall": 54,
       "bid": "at-large",
-      "net": 49,
-      "power": 36,
-      "resume": 53,
-      "quad1": "1-3",
-      "roadNeutral": "1-3"
+      "net": 39,
+      "power": 40,
+      "resume": 72,
+      "quad1": "1-4",
+      "roadNeutral": "2-2"
      }
     ],
     "13": [
      {
-      "name": "UC Santa Barbara",
-      "conf": "Big West",
-      "record": "8-1",
-      "overall": 57,
+      "name": "Saint Mary's",
+      "conf": "WCC",
+      "record": "9-4",
+      "overall": 55,
       "bid": "auto",
-      "net": 61,
-      "power": 83,
-      "resume": 69,
-      "quad1": "0-0",
-      "roadNeutral": "3-1"
+      "net": 51,
+      "power": 57,
+      "resume": 57,
+      "quad1": "1-3",
+      "roadNeutral": "1-4"
      }
     ],
     "14": [
      {
-      "name": "Central Arkansas",
-      "conf": "UAC",
-      "record": "5-4",
+      "name": "McNeese St.",
+      "conf": "Southland",
+      "record": "8-2",
       "overall": 61,
       "bid": "auto",
-      "net": 106,
-      "power": 123,
-      "resume": 66,
-      "quad1": "0-4",
-      "roadNeutral": "3-4"
+      "net": 111,
+      "power": 106,
+      "resume": 79,
+      "quad1": "0-1",
+      "roadNeutral": "5-2"
      }
     ],
     "15": [
      {
-      "name": "Old Dominion",
-      "conf": "Sun Belt",
-      "record": "7-4",
-      "overall": 65,
+      "name": "Western Kentucky",
+      "conf": "CUSA",
+      "record": "6-4",
+      "overall": 63,
       "bid": "auto",
-      "net": 115,
-      "power": 130,
-      "resume": 86,
+      "net": 92,
+      "power": 100,
+      "resume": 100,
       "quad1": "0-2",
       "roadNeutral": "2-4"
-     },
-     {
-      "name": "Siena",
-      "conf": "Metro",
-      "record": "10-3",
-      "overall": 66,
-      "bid": "auto",
-      "net": 132,
-      "power": 150,
-      "resume": 87,
-      "quad1": "0-2",
-      "roadNeutral": "5-3"
      }
     ],
     "16": [
@@ -1284,23 +1286,23 @@
       "record": "6-4",
       "overall": 73,
       "bid": "auto",
-      "net": 218,
+      "net": 217,
       "power": 286,
-      "resume": 117,
+      "resume": 116,
       "quad1": "0-1",
       "roadNeutral": "3-4"
      },
      {
-      "name": "Howard",
-      "conf": "MEAC",
+      "name": "UMass Lowell",
+      "conf": "America East",
       "record": "6-6",
       "overall": 74,
       "bid": "auto",
-      "net": 215,
-      "power": 200,
-      "resume": 226,
-      "quad1": "0-0",
-      "roadNeutral": "3-4"
+      "net": 199,
+      "power": 204,
+      "resume": 224,
+      "quad1": "0-1",
+      "roadNeutral": "4-5"
      }
     ]
    }
@@ -1310,24 +1312,24 @@
   {
    "day": "Tuesday",
    "site": "Dayton",
-   "region": "Midwest",
+   "region": "South",
    "seed": 12,
    "teams": [
-    "Michigan",
-    "North Carolina"
+    "Virginia Tech",
+    "Michigan"
    ],
-   "winnerPlaysIn": "Spokane"
+   "winnerPlaysIn": "Omaha"
   },
   {
    "day": "Tuesday",
    "site": "Dayton",
    "region": "South",
-   "seed": 12,
+   "seed": 15,
    "teams": [
-    "N.C. State",
-    "Xavier"
+    "Wright St.",
+    "Siena"
    ],
-   "winnerPlaysIn": "Omaha"
+   "winnerPlaysIn": "Fort Worth"
   },
   {
    "day": "Tuesday",
@@ -1336,20 +1338,20 @@
    "seed": 16,
    "teams": [
     "Fairleigh Dickinson",
-    "Howard"
+    "UMass Lowell"
    ],
    "winnerPlaysIn": "Omaha"
   },
   {
    "day": "Tuesday",
    "site": "Wichita",
-   "region": "Midwest",
+   "region": "South",
    "seed": 11,
    "teams": [
-    "SMU",
-    "Minnesota"
+    "Notre Dame",
+    "Arkansas"
    ],
-   "winnerPlaysIn": "Pittsburgh"
+   "winnerPlaysIn": "Spokane"
   },
   {
    "day": "Tuesday",
@@ -1357,8 +1359,8 @@
    "region": "West",
    "seed": 12,
    "teams": [
-    "Marquette",
-    "Arkansas"
+    "N.C. State",
+    "Iowa"
    ],
    "winnerPlaysIn": "Spokane"
   },
@@ -1368,7 +1370,7 @@
    "region": "South",
    "seed": 16,
    "teams": [
-    "UMass Lowell",
+    "Howard",
     "Bethune Cookman"
    ],
    "winnerPlaysIn": "Fort Worth"
@@ -1376,13 +1378,13 @@
   {
    "day": "Wednesday",
    "site": "Dayton",
-   "region": "West",
-   "seed": 15,
+   "region": "East",
+   "seed": 12,
    "teams": [
-    "Old Dominion",
-    "Siena"
+    "Oregon St.",
+    "Syracuse"
    ],
-   "winnerPlaysIn": "Charlotte"
+   "winnerPlaysIn": "Minneapolis"
   },
   {
    "day": "Wednesday",
@@ -1409,22 +1411,22 @@
   {
    "day": "Wednesday",
    "site": "Wichita",
-   "region": "South",
+   "region": "West",
    "seed": 11,
    "teams": [
-    "Notre Dame",
-    "San Diego St."
+    "San Diego St.",
+    "Marquette"
    ],
    "winnerPlaysIn": "Sacramento"
   },
   {
    "day": "Wednesday",
    "site": "Wichita",
-   "region": "East",
+   "region": "Midwest",
    "seed": 12,
    "teams": [
-    "Oregon St.",
-    "Virginia Tech"
+    "SMU",
+    "Minnesota"
    ],
    "winnerPlaysIn": "Minneapolis"
   },
@@ -1442,28 +1444,28 @@
  ],
  "bubble": {
   "lastFourByes": [
-   "Gonzaga",
-   "Oklahoma St.",
    "Kentucky",
+   "Gonzaga",
+   "Auburn",
    "Baylor"
   ],
   "lastFourIn": [
-   "Michigan",
-   "North Carolina",
+   "Oregon St.",
+   "Syracuse",
    "N.C. State",
-   "Xavier"
+   "Iowa"
   ],
   "firstFourOut": [
-   "Iowa",
+   "Xavier",
+   "Memphis",
    "Ohio St.",
-   "Syracuse",
-   "Memphis"
+   "North Carolina"
   ],
   "nextFourOut": [
    "Georgia",
    "Villanova",
-   "Providence",
-   "Texas St."
+   "Texas St.",
+   "Mississippi St."
   ]
  }
 }
