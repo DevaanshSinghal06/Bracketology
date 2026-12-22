@@ -1,53 +1,53 @@
 team,conf,final_rank,w,l,score,status
-Arizona,Big 12,4,10,2,1.8732,in
-Texas,SEC,5,12,0,1.8555,in
-Kansas,Big 12,6,10,2,1.873,in
+Arizona,Big 12,4,11,2,1.8789,in
+Texas,SEC,5,13,0,1.8574,in
+Kansas,Big 12,6,10,2,1.8749,in
 LSU,SEC,7,11,0,1.8026,in
-Indiana,Big Ten,8,13,0,1.8238,in
-Florida,SEC,10,10,2,1.7851,in
+Indiana,Big Ten,9,13,0,1.8257,in
+Florida,SEC,10,11,2,1.7946,in
 Virginia,ACC,11,12,1,1.7727,in
-UCLA,Big Ten,12,11,1,1.7414,in
-USC,Big Ten,13,12,1,1.7253,in
-West Virginia,Big 12,14,11,2,1.7179,in
-Nebraska,Big Ten,15,12,1,1.7374,in
-Michigan St.,Big Ten,17,11,1,1.7005,in
-Mississippi,SEC,18,11,1,1.6825,in
-Texas A&M,SEC,20,11,1,1.6047,in
-Miami FL,ACC,21,10,3,1.6269,in
-Texas Tech,Big 12,22,9,2,1.5956,in
+UCLA,Big Ten,12,11,1,1.7433,in
+USC,Big Ten,13,12,1,1.7215,in
+West Virginia,Big 12,14,12,2,1.7121,in
+Nebraska,Big Ten,15,12,1,1.7355,in
+Michigan St.,Big Ten,16,11,1,1.7025,in
+Mississippi,SEC,17,11,1,1.6844,in
+Texas A&M,SEC,20,12,1,1.6047,in
+Miami FL,ACC,21,11,3,1.6231,in
+Texas Tech,Big 12,22,9,3,1.5823,in
 Connecticut,Big East,23,8,4,1.5719,in
-Cincinnati,Big 12,24,11,1,1.4994,in
-Louisville,ACC,25,9,4,1.4981,in
-BYU,Big 12,26,10,3,1.5228,in
-Iowa St.,Big 12,27,9,3,1.4842,in
-Creighton,Big East,28,10,3,1.4673,in
-TCU,Big 12,29,10,2,1.4613,in
-Pittsburgh,ACC,30,12,1,1.4835,in
-Tennessee,SEC,31,10,3,1.4498,in
-Alabama,SEC,32,8,4,1.4454,in
-Oklahoma St.,Big 12,33,10,3,1.4456,in
-Seton Hall,Big East,34,12,1,1.4077,in
-Kentucky,SEC,35,9,3,1.4131,in
+Cincinnati,Big 12,24,11,1,1.5032,in
+Louisville,ACC,25,9,4,1.5019,in
+BYU,Big 12,26,10,3,1.5209,in
+Iowa St.,Big 12,27,10,3,1.488,in
+Creighton,Big East,28,10,3,1.473,in
+TCU,Big 12,29,10,2,1.4594,in
+Pittsburgh,ACC,30,13,1,1.4854,in
+Tennessee,SEC,31,10,3,1.4535,in
+Oklahoma St.,Big 12,32,10,3,1.4456,in
+Kentucky,SEC,33,9,3,1.413,in
+Seton Hall,Big East,34,12,1,1.4115,in
+Alabama,SEC,35,8,5,1.4359,in
 Gonzaga,Pac-12,36,6,5,1.4026,in
-San Diego St.,Pac-12,37,9,2,1.396,in
-Marquette,Big East,38,9,4,1.4041,in
-Baylor,Big 12,39,8,3,1.3579,in
-Auburn,SEC,42,8,4,1.3499,in
-Notre Dame,ACC,43,10,3,1.3023,in
-Virginia Tech,ACC,44,10,3,1.2826,in
-Minnesota,Big Ten,46,9,4,1.2766,in
-Syracuse,ACC,47,10,2,1.2822,in
-SMU,ACC,48,11,2,1.2643,in
-Oregon St.,Pac-12,50,13,0,1.253,in
-Michigan,Big Ten,51,7,5,1.247,in
-Arkansas,SEC,52,8,4,1.2703,in
-N.C. State,ACC,53,9,4,1.1959,in
-Iowa,Big Ten,54,8,4,1.225,in
-Xavier,Big East,56,9,4,1.1756,out
-Memphis,American,57,7,5,1.1836,out
-Ohio St.,Big Ten,58,7,6,1.1616,out
-Georgia,SEC,59,10,3,1.1482,out
-North Carolina,ACC,60,8,4,1.1424,out
-Villanova,Big East,62,8,4,1.1429,out
-Mississippi St.,SEC,63,9,4,1.1273,out
-Nevada,Mountain West,64,10,2,1.1289,out
+San Diego St.,Pac-12,37,9,2,1.3922,in
+Marquette,Big East,38,9,4,1.406,in
+Baylor,Big 12,39,8,3,1.356,in
+Auburn,SEC,42,8,4,1.3461,in
+Notre Dame,ACC,43,11,3,1.2946,in
+Virginia Tech,ACC,44,11,3,1.2845,in
+Syracuse,ACC,45,10,2,1.2822,in
+Minnesota,Big Ten,46,9,4,1.2709,in
+SMU,ACC,48,11,2,1.2624,in
+Arkansas,SEC,50,8,4,1.2723,in
+Michigan,Big Ten,51,8,5,1.2395,in
+Iowa,Big Ten,52,9,4,1.2345,in
+Oregon St.,Pac-12,53,13,1,1.236,in
+N.C. State,ACC,54,9,4,1.2016,in
+Xavier,Big East,56,9,4,1.1775,out
+Memphis,American,57,7,5,1.1817,out
+Ohio St.,Big Ten,58,7,6,1.154,out
+North Carolina,ACC,59,9,4,1.1537,out
+Georgia,SEC,60,10,3,1.1538,out
+Mississippi St.,SEC,61,9,4,1.1331,out
+Nevada,Mountain West,63,10,2,1.127,out
+Villanova,Big East,64,8,4,1.1448,out
