@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21 17:54 UTC",
+ "built": "2026-12-22 02:08 UTC",
  "trade": "as seeded",
  "notes": [],
  "relaxed": [
@@ -132,7 +132,7 @@
       "overall": 10,
       "bid": "auto",
       "net": 12,
-      "power": 9,
+      "power": 8,
       "resume": 16,
       "quad1": "2-0",
       "roadNeutral": "5-0"
@@ -146,7 +146,7 @@
       "overall": 14,
       "bid": "at-large",
       "net": 8,
-      "power": 14,
+      "power": 13,
       "resume": 19,
       "quad1": "2-2",
       "roadNeutral": "4-2"
@@ -154,15 +154,15 @@
     ],
     "5": [
      {
-      "name": "Michigan St.",
-      "conf": "Big Ten",
+      "name": "Utah St.",
+      "conf": "Pac-12",
       "record": "11-1",
       "overall": 17,
-      "bid": "at-large",
-      "net": 25,
-      "power": 20,
-      "resume": 12,
-      "quad1": "2-1",
+      "bid": "auto",
+      "net": 5,
+      "power": 18,
+      "resume": 22,
+      "quad1": "3-1",
       "roadNeutral": "4-1"
      }
     ],
@@ -252,28 +252,28 @@
     ],
     "12": [
      {
-      "name": "Virginia Tech",
-      "conf": "ACC",
-      "record": "10-3",
-      "overall": 44,
+      "name": "Michigan",
+      "conf": "Big Ten",
+      "record": "7-5",
+      "overall": 51,
       "bid": "at-large",
-      "net": 49,
-      "power": 45,
-      "resume": 48,
-      "quad1": "1-3",
-      "roadNeutral": "3-2"
+      "net": 69,
+      "power": 38,
+      "resume": 55,
+      "quad1": "2-4",
+      "roadNeutral": "2-5"
      },
      {
-      "name": "Syracuse",
-      "conf": "ACC",
-      "record": "10-2",
-      "overall": 48,
+      "name": "Arkansas",
+      "conf": "SEC",
+      "record": "8-4",
+      "overall": 52,
       "bid": "at-large",
-      "net": 31,
-      "power": 49,
-      "resume": 47,
-      "quad1": "0-2",
-      "roadNeutral": "2-2"
+      "net": 52,
+      "power": 35,
+      "resume": 59,
+      "quad1": "0-4",
+      "roadNeutral": "1-4"
      }
     ],
     "13": [
@@ -284,7 +284,7 @@
       "overall": 56,
       "bid": "auto",
       "net": 74,
-      "power": 54,
+      "power": 53,
       "resume": 61,
       "quad1": "0-2",
       "roadNeutral": "4-3"
@@ -326,7 +326,7 @@
       "overall": 69,
       "bid": "auto",
       "net": 148,
-      "power": 136,
+      "power": 135,
       "resume": 146,
       "quad1": "0-1",
       "roadNeutral": "3-3"
@@ -338,8 +338,8 @@
       "overall": 70,
       "bid": "auto",
       "net": 160,
-      "power": 175,
-      "resume": 141,
+      "power": 172,
+      "resume": 134,
       "quad1": "0-5",
       "roadNeutral": "5-7"
      }
@@ -372,8 +372,8 @@
       4,
       13
      ],
-     "city": "Spokane",
-     "venue": "Numerica Veterans Arena",
+     "city": "Omaha",
+     "venue": "CHI Health Center",
      "days": "Thu/Sat"
     },
     {
@@ -444,15 +444,15 @@
     ],
     "4": [
      {
-      "name": "Utah St.",
-      "conf": "Pac-12",
+      "name": "Michigan St.",
+      "conf": "Big Ten",
       "record": "11-1",
       "overall": 15,
-      "bid": "auto",
-      "net": 5,
-      "power": 12,
-      "resume": 22,
-      "quad1": "3-1",
+      "bid": "at-large",
+      "net": 25,
+      "power": 20,
+      "resume": 12,
+      "quad1": "2-1",
       "roadNeutral": "4-1"
      }
     ],
@@ -478,7 +478,7 @@
       "overall": 22,
       "bid": "at-large",
       "net": 16,
-      "power": 8,
+      "power": 9,
       "resume": 36,
       "quad1": "1-3",
       "roadNeutral": "2-3"
@@ -503,7 +503,7 @@
       "name": "Tennessee",
       "conf": "SEC",
       "record": "10-3",
-      "overall": 30,
+      "overall": 31,
       "bid": "at-large",
       "net": 41,
       "power": 33,
@@ -534,7 +534,7 @@
       "overall": 37,
       "bid": "at-large",
       "net": 27,
-      "power": 42,
+      "power": 43,
       "resume": 37,
       "quad1": "1-2",
       "roadNeutral": "4-2"
@@ -548,7 +548,7 @@
       "overall": 46,
       "bid": "auto",
       "net": 40,
-      "power": 60,
+      "power": 61,
       "resume": 40,
       "quad1": "1-1",
       "roadNeutral": "2-2"
@@ -556,42 +556,42 @@
     ],
     "12": [
      {
-      "name": "Michigan",
-      "conf": "Big Ten",
-      "record": "7-5",
-      "overall": 51,
+      "name": "Virginia Tech",
+      "conf": "ACC",
+      "record": "10-3",
+      "overall": 44,
       "bid": "at-large",
-      "net": 69,
-      "power": 38,
-      "resume": 55,
-      "quad1": "2-4",
-      "roadNeutral": "2-5"
+      "net": 49,
+      "power": 45,
+      "resume": 48,
+      "quad1": "1-3",
+      "roadNeutral": "3-2"
      },
      {
-      "name": "Arkansas",
-      "conf": "SEC",
-      "record": "8-4",
-      "overall": 52,
+      "name": "SMU",
+      "conf": "ACC",
+      "record": "11-2",
+      "overall": 48,
       "bid": "at-large",
-      "net": 52,
-      "power": 35,
-      "resume": 59,
-      "quad1": "0-4",
-      "roadNeutral": "1-4"
+      "net": 48,
+      "power": 66,
+      "resume": 39,
+      "quad1": "2-2",
+      "roadNeutral": "3-2"
      }
     ],
     "13": [
      {
-      "name": "Saint Mary's",
-      "conf": "WCC",
-      "record": "9-4",
-      "overall": 55,
+      "name": "Tennessee Tech",
+      "conf": "SoCon",
+      "record": "8-3",
+      "overall": 58,
       "bid": "auto",
-      "net": 51,
-      "power": 55,
-      "resume": 56,
-      "quad1": "1-3",
-      "roadNeutral": "1-4"
+      "net": 64,
+      "power": 107,
+      "resume": 69,
+      "quad1": "0-3",
+      "roadNeutral": "4-3"
      }
     ],
     "14": [
@@ -628,7 +628,7 @@
       "overall": 68,
       "bid": "auto",
       "net": 143,
-      "power": 149,
+      "power": 147,
       "resume": 130,
       "quad1": "0-3",
       "roadNeutral": "3-4"
@@ -642,7 +642,7 @@
       "overall": 71,
       "bid": "auto",
       "net": 134,
-      "power": 190,
+      "power": 189,
       "resume": 144,
       "quad1": "0-0",
       "roadNeutral": "5-3"
@@ -654,7 +654,7 @@
       "overall": 72,
       "bid": "auto",
       "net": 175,
-      "power": 208,
+      "power": 207,
       "resume": 133,
       "quad1": "0-3",
       "roadNeutral": "1-5"
@@ -688,8 +688,8 @@
       4,
       13
      ],
-     "city": "Omaha",
-     "venue": "CHI Health Center",
+     "city": "Spokane",
+     "venue": "Numerica Veterans Arena",
      "days": "Thu/Sat"
     },
     {
@@ -752,7 +752,7 @@
       "overall": 12,
       "bid": "at-large",
       "net": 9,
-      "power": 15,
+      "power": 14,
       "resume": 13,
       "quad1": "2-0",
       "roadNeutral": "4-1"
@@ -766,7 +766,7 @@
       "overall": 16,
       "bid": "at-large",
       "net": 13,
-      "power": 13,
+      "power": 12,
       "resume": 14,
       "quad1": "1-0",
       "roadNeutral": "6-0"
@@ -819,10 +819,10 @@
       "name": "Pittsburgh",
       "conf": "ACC",
       "record": "12-1",
-      "overall": 31,
+      "overall": 30,
       "bid": "at-large",
       "net": 37,
-      "power": 50,
+      "power": 49,
       "resume": 11,
       "quad1": "1-1",
       "roadNeutral": "5-0"
@@ -864,7 +864,7 @@
       "overall": 43,
       "bid": "at-large",
       "net": 42,
-      "power": 53,
+      "power": 54,
       "resume": 38,
       "quad1": "1-2",
       "roadNeutral": "3-1"
@@ -884,16 +884,16 @@
     ],
     "12": [
      {
-      "name": "SMU",
+      "name": "Syracuse",
       "conf": "ACC",
-      "record": "11-2",
+      "record": "10-2",
       "overall": 47,
       "bid": "at-large",
-      "net": 48,
-      "power": 66,
-      "resume": 39,
-      "quad1": "2-2",
-      "roadNeutral": "3-2"
+      "net": 31,
+      "power": 50,
+      "resume": 47,
+      "quad1": "0-2",
+      "roadNeutral": "2-2"
      },
      {
       "name": "Oregon St.",
@@ -902,7 +902,7 @@
       "overall": 50,
       "bid": "at-large",
       "net": 46,
-      "power": 82,
+      "power": 80,
       "resume": 27,
       "quad1": "0-0",
       "roadNeutral": "3-0"
@@ -910,16 +910,16 @@
     ],
     "13": [
      {
-      "name": "Tennessee Tech",
-      "conf": "SoCon",
-      "record": "8-3",
-      "overall": 58,
+      "name": "Saint Mary's",
+      "conf": "WCC",
+      "record": "9-4",
+      "overall": 55,
       "bid": "auto",
-      "net": 64,
-      "power": 107,
-      "resume": 69,
-      "quad1": "0-3",
-      "roadNeutral": "4-3"
+      "net": 51,
+      "power": 55,
+      "resume": 56,
+      "quad1": "1-3",
+      "roadNeutral": "1-4"
      }
     ],
     "14": [
@@ -930,7 +930,7 @@
       "overall": 62,
       "bid": "auto",
       "net": 105,
-      "power": 123,
+      "power": 124,
       "resume": 67,
       "quad1": "0-4",
       "roadNeutral": "4-4"
@@ -970,7 +970,7 @@
       "overall": 75,
       "bid": "auto",
       "net": 227,
-      "power": 210,
+      "power": 208,
       "resume": 229,
       "quad1": "0-0",
       "roadNeutral": "3-5"
@@ -1108,7 +1108,7 @@
       "overall": 19,
       "bid": "auto",
       "net": 19,
-      "power": 17,
+      "power": 16,
       "resume": 21,
       "quad1": "2-2",
       "roadNeutral": "2-2"
@@ -1122,7 +1122,7 @@
       "overall": 23,
       "bid": "at-large",
       "net": 22,
-      "power": 16,
+      "power": 15,
       "resume": 35,
       "quad1": "1-4",
       "roadNeutral": "1-4"
@@ -1136,7 +1136,7 @@
       "overall": 27,
       "bid": "at-large",
       "net": 29,
-      "power": 18,
+      "power": 17,
       "resume": 49,
       "quad1": "2-2",
       "roadNeutral": "3-3"
@@ -1178,7 +1178,7 @@
       "overall": 40,
       "bid": "auto",
       "net": 54,
-      "power": 62,
+      "power": 64,
       "resume": 24,
       "quad1": "1-1",
       "roadNeutral": "4-1"
@@ -1218,7 +1218,7 @@
       "overall": 53,
       "bid": "at-large",
       "net": 55,
-      "power": 43,
+      "power": 44,
       "resume": 63,
       "quad1": "2-2",
       "roadNeutral": "2-3"
@@ -1272,7 +1272,7 @@
       "overall": 63,
       "bid": "auto",
       "net": 92,
-      "power": 100,
+      "power": 99,
       "resume": 99,
       "quad1": "0-2",
       "roadNeutral": "2-4"
@@ -1347,10 +1347,10 @@
    "region": "Midwest",
    "seed": 12,
    "teams": [
-    "Michigan",
-    "Arkansas"
+    "Virginia Tech",
+    "SMU"
    ],
-   "winnerPlaysIn": "Spokane"
+   "winnerPlaysIn": "Omaha"
   },
   {
    "day": "Tuesday",
@@ -1358,10 +1358,10 @@
    "region": "South",
    "seed": 12,
    "teams": [
-    "SMU",
+    "Syracuse",
     "Oregon St."
    ],
-   "winnerPlaysIn": "Omaha"
+   "winnerPlaysIn": "Spokane"
   },
   {
    "day": "Tuesday",
@@ -1380,8 +1380,8 @@
    "region": "East",
    "seed": 12,
    "teams": [
-    "Virginia Tech",
-    "Syracuse"
+    "Michigan",
+    "Arkansas"
    ],
    "winnerPlaysIn": "Minneapolis"
   },
@@ -1462,8 +1462,8 @@
   ],
   "nextFourOut": [
    "Georgia",
-   "Villanova",
    "Mississippi St.",
+   "Villanova",
    "Texas St."
   ]
  }
