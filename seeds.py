@@ -6,7 +6,7 @@ order; that order is each team's overall seed, 1 to 76.
 Twenty-four teams play in the Opening Round: the last 12 at-large teams and
 the last 12 automatic bids. Each group is paired off in order (first with
 second, third with fourth, and so on). A pair from the same conference trades
-its second team with the next pair's first team (Rule 9).
+one team with the nearest game that leaves both games mixed (Rule 9).
 
 The other 52 teams fill these places in order:
   lines 1 to 10   four teams each
@@ -27,13 +27,33 @@ AT_LARGE_GAME_LINES = [11, 11, 12, 12, 12, 12]
 AUTO_GAME_LINES = [15, 15, 16, 16, 16, 16]
 
 
+def mixed(game):
+    return game[0]["conf"] != game[1]["conf"]
+
+
 def pair_up(teams):
-    """Pair teams in order, re-pairing a same-conference game with the next game."""
+    """Pair teams in order, then break up any same-conference game (Rule 9).
+
+    A same-conference game trades one team with another game. The nearest
+    game is tried first, the next one down before the one above, and the
+    first trade that leaves both games mixed is used.
+    """
     games = [[teams[i], teams[i + 1]] for i in range(0, len(teams), 2)]
-    for i in range(len(games) - 1):
-        if games[i][0]["conf"] == games[i][1]["conf"]:
-            print(f"Re-paired: {games[i][0]['team']} and {games[i][1]['team']} are both {games[i][0]['conf']}.")
-            games[i][1], games[i + 1][0] = games[i + 1][0], games[i][1]
+    for i in range(len(games)):
+        if mixed(games[i]):
+            continue
+        both = f"{games[i][0]['team']} and {games[i][1]['team']} are both {games[i][0]['conf']}"
+        others = sorted((j for j in range(len(games)) if j != i), key=lambda j: (abs(j - i), j < i))
+        # Prefer moving this game's second team; prefer taking the other game's first team.
+        trades = [(j, mine, theirs) for j in others for mine in (1, 0) for theirs in (0, 1)]
+        for j, mine, theirs in trades:
+            games[i][mine], games[j][theirs] = games[j][theirs], games[i][mine]
+            if mixed(games[i]) and mixed(games[j]):
+                print(f"Re-paired: {both}. Traded with game {j + 1}.")
+                break
+            games[i][mine], games[j][theirs] = games[j][theirs], games[i][mine]  # undo
+        else:
+            raise ValueError(f"Rule 9 cannot be met: {both} and no trade separates them.")
     return games
 
 
@@ -69,6 +89,10 @@ def main():
                 team["game"] = number
 
     out = pd.DataFrame(teams)[["overall", "line", "team", "conf", "bid", "game", "w", "l", "final_rank", "score", "net"]]
+    paired = out[out["game"] != ""].groupby("game")["conf"].nunique()
+    if (paired < 2).any():
+        print(f"Opening Round game(s) {list(paired[paired < 2].index)} are between teams from one conference.")
+        return 1
     out.to_csv("field.csv", index=False)
 
     print(f"Saved field.csv with {len(out)} teams and {number} Opening Round games.")
