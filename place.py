@@ -169,10 +169,13 @@ def build(direct, games, trade_games, places, conf_count):
         if not shared:
             return 0, None, False
         big = any(conf_count[conf] >= BIG_CONFERENCE for conf in shared)
+        # Name the two teams involved, which in a pairing may not be the first one listed.
+        one = next(team["team"] for team in place if team["conf"] == shared[0])
+        two = next(team["team"] for team in other_place if team["conf"] == shared[0])
         if FIRST_ROUND[line] == other_line:
-            return FIRST_ROUND_CLASH, f"first-round same-conference game ({shared[0]})", True
+            return FIRST_ROUND_CLASH, f"{one} and {two} ({shared[0]}) would meet in the first round", True
         if POD[line] == POD[other_line]:
-            note = f"possible second-round same-conference game ({shared[0]})"
+            note = f"{one} and {two} ({shared[0]}) could meet in the second round"
             return (SECOND_ROUND_CLASH_BIG, note, False) if big else (SECOND_ROUND_CLASH, note, True)
         if HALF[POD[line]] == HALF[POD[other_line]]:
             return (SAME_HALF_BIG if big else SAME_HALF), None, False
@@ -461,8 +464,8 @@ def main():
     except FileNotFoundError:
         pass
 
-    relaxed = sorted({f"{team}: {note}" for _, team, note, serious in result["problems"]
-                      if "second-round" in note and not serious})
+    relaxed = sorted({note for _, _, note, serious in result["problems"]
+                      if "second round" in note and not serious})
     output = {
         "built": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "trade": result["trade"],
@@ -496,7 +499,7 @@ def main():
         print(f"  WARNING: {result['serious']} serious problem(s) remain:")
         for line, team, note, serious in result["problems"]:
             if serious:
-                print(f"    {team}: {note}")
+                print(f"    {note}")
     return 0
 
 
