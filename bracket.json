@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22 19:50 UTC",
+ "built": "2026-12-23 00:28 UTC",
  "trade": "as seeded",
  "notes": [
   "Lines 9 and 15 were re-placed together to clear a conflict."
@@ -27,8 +27,8 @@
   "MAC": 1,
   "CAA": 1,
   "Southland": 1,
-  "CUSA": 1,
   "UAC": 1,
+  "CUSA": 1,
   "Sun Belt": 1,
   "Horizon": 1,
   "Big Sky": 1,
@@ -229,7 +229,7 @@
       "name": "Grand Canyon",
       "conf": "Mountain West",
       "record": "10-2",
-      "overall": 41,
+      "overall": 40,
       "bid": "auto",
       "net": 53,
       "power": 47,
@@ -252,16 +252,16 @@
       "roadNeutral": "2-3"
      },
      {
-      "name": "Virginia Tech",
+      "name": "Syracuse",
       "conf": "ACC",
-      "record": "11-3",
+      "record": "10-2",
       "overall": 43,
       "bid": "at-large",
-      "net": 48,
-      "power": 44,
-      "resume": 45,
-      "quad1": "1-3",
-      "roadNeutral": "3-2"
+      "net": 31,
+      "power": 46,
+      "resume": 42,
+      "quad1": "0-2",
+      "roadNeutral": "2-2"
      }
     ],
     "12": [
@@ -284,7 +284,7 @@
       "overall": 51,
       "bid": "at-large",
       "net": 73,
-      "power": 41,
+      "power": 39,
       "resume": 56,
       "quad1": "2-4",
       "roadNeutral": "2-5"
@@ -306,16 +306,16 @@
     ],
     "14": [
      {
-      "name": "Western Kentucky",
-      "conf": "CUSA",
+      "name": "Central Arkansas",
+      "conf": "UAC",
       "record": "6-4",
       "overall": 62,
       "bid": "auto",
-      "net": 93,
-      "power": 100,
-      "resume": 96,
-      "quad1": "1-2",
-      "roadNeutral": "2-4"
+      "net": 107,
+      "power": 125,
+      "resume": 65,
+      "quad1": "0-4",
+      "roadNeutral": "4-4"
      }
     ],
     "15": [
@@ -326,7 +326,7 @@
       "overall": 67,
       "bid": "auto",
       "net": 145,
-      "power": 164,
+      "power": 162,
       "resume": 107,
       "quad1": "0-2",
       "roadNeutral": "5-4"
@@ -352,7 +352,7 @@
       "overall": 69,
       "bid": "auto",
       "net": 147,
-      "power": 134,
+      "power": 135,
       "resume": 134,
       "quad1": "0-1",
       "roadNeutral": "3-3"
@@ -574,7 +574,7 @@
       "overall": 45,
       "bid": "auto",
       "net": 58,
-      "power": 66,
+      "power": 67,
       "resume": 25,
       "quad1": "0-1",
       "roadNeutral": "4-1"
@@ -614,7 +614,7 @@
       "overall": 57,
       "bid": "auto",
       "net": 56,
-      "power": 82,
+      "power": 83,
       "resume": 66,
       "quad1": "0-0",
       "roadNeutral": "3-1"
@@ -654,7 +654,7 @@
       "overall": 66,
       "bid": "auto",
       "net": 118,
-      "power": 120,
+      "power": 121,
       "resume": 141,
       "quad1": "0-4",
       "roadNeutral": "1-6"
@@ -764,7 +764,7 @@
       "overall": 6,
       "bid": "at-large",
       "net": 5,
-      "power": 10,
+      "power": 11,
       "resume": 4,
       "quad1": "4-0",
       "roadNeutral": "5-0"
@@ -834,7 +834,7 @@
       "overall": 25,
       "bid": "at-large",
       "net": 44,
-      "power": 39,
+      "power": 38,
       "resume": 22,
       "quad1": "4-2",
       "roadNeutral": "4-2"
@@ -862,7 +862,7 @@
       "overall": 35,
       "bid": "at-large",
       "net": 29,
-      "power": 43,
+      "power": 44,
       "resume": 29,
       "quad1": "1-2",
       "roadNeutral": "4-2"
@@ -904,7 +904,7 @@
       "overall": 47,
       "bid": "at-large",
       "net": 49,
-      "power": 62,
+      "power": 63,
       "resume": 34,
       "quad1": "2-2",
       "roadNeutral": "3-2"
@@ -952,16 +952,16 @@
     ],
     "15": [
      {
-      "name": "Central Arkansas",
-      "conf": "UAC",
+      "name": "Western Kentucky",
+      "conf": "CUSA",
       "record": "6-4",
       "overall": 63,
       "bid": "auto",
-      "net": 107,
-      "power": 125,
-      "resume": 65,
-      "quad1": "0-4",
-      "roadNeutral": "4-4"
+      "net": 93,
+      "power": 100,
+      "resume": 96,
+      "quad1": "1-2",
+      "roadNeutral": "2-4"
      }
     ],
     "16": [
@@ -972,7 +972,7 @@
       "overall": 73,
       "bid": "auto",
       "net": 234,
-      "power": 284,
+      "power": 285,
       "resume": 116,
       "quad1": "0-2",
       "roadNeutral": "3-5"
@@ -1068,7 +1068,7 @@
       "overall": 8,
       "bid": "at-large",
       "net": 6,
-      "power": 11,
+      "power": 10,
       "resume": 3,
       "quad1": "2-0",
       "roadNeutral": "3-0"
@@ -1166,7 +1166,7 @@
       "overall": 33,
       "bid": "at-large",
       "net": 35,
-      "power": 38,
+      "power": 37,
       "resume": 28,
       "quad1": "3-2",
       "roadNeutral": "3-1"
@@ -1191,25 +1191,25 @@
       "name": "Iowa",
       "conf": "Big Ten",
       "record": "9-4",
-      "overall": 40,
+      "overall": 41,
       "bid": "at-large",
       "net": 34,
-      "power": 37,
+      "power": 36,
       "resume": 49,
       "quad1": "3-4",
       "roadNeutral": "3-2"
      },
      {
-      "name": "Syracuse",
+      "name": "Virginia Tech",
       "conf": "ACC",
-      "record": "10-2",
+      "record": "11-3",
       "overall": 44,
       "bid": "at-large",
-      "net": 31,
-      "power": 46,
-      "resume": 42,
-      "quad1": "0-2",
-      "roadNeutral": "2-2"
+      "net": 48,
+      "power": 45,
+      "resume": 45,
+      "quad1": "1-3",
+      "roadNeutral": "3-2"
      }
     ],
     "12": [
@@ -1220,7 +1220,7 @@
       "overall": 52,
       "bid": "at-large",
       "net": 52,
-      "power": 45,
+      "power": 43,
       "resume": 69,
       "quad1": "2-2",
       "roadNeutral": "2-3"
@@ -1232,7 +1232,7 @@
       "overall": 55,
       "bid": "at-large",
       "net": 55,
-      "power": 83,
+      "power": 84,
       "resume": 38,
       "quad1": "0-0",
       "roadNeutral": "3-1"
@@ -1317,7 +1317,7 @@
    "seed": 11,
    "teams": [
     "Iowa",
-    "Syracuse"
+    "Virginia Tech"
    ],
    "winnerPlaysIn": "Pittsburgh"
   },
@@ -1416,7 +1416,7 @@
    "seed": 11,
    "teams": [
     "Baylor",
-    "Virginia Tech"
+    "Syracuse"
    ],
    "winnerPlaysIn": "Sacramento"
   },
