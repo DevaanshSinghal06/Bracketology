@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23 18:58 UTC",
+ "built": "2026-12-24 00:20 UTC",
  "trade": "as seeded",
  "notes": [
   "Lines 15 and 16 were re-placed together to clear a conflict."
@@ -148,7 +148,7 @@
       "overall": 15,
       "bid": "at-large",
       "net": 11,
-      "power": 15,
+      "power": 16,
       "resume": 19,
       "quad1": "2-2",
       "roadNeutral": "4-2"
@@ -218,7 +218,7 @@
       "overall": 34,
       "bid": "at-large",
       "net": 42,
-      "power": 59,
+      "power": 58,
       "resume": 16,
       "quad1": "2-1",
       "roadNeutral": "5-1"
@@ -326,7 +326,7 @@
       "overall": 67,
       "bid": "auto",
       "net": 143,
-      "power": 160,
+      "power": 161,
       "resume": 109,
       "quad1": "0-2",
       "roadNeutral": "5-4"
@@ -504,7 +504,7 @@
       "overall": 23,
       "bid": "at-large",
       "net": 22,
-      "power": 17,
+      "power": 14,
       "resume": 39,
       "quad1": "1-4",
       "roadNeutral": "1-4"
@@ -818,7 +818,7 @@
       "overall": 17,
       "bid": "auto",
       "net": 19,
-      "power": 14,
+      "power": 15,
       "resume": 20,
       "quad1": "3-2",
       "roadNeutral": "2-2"
@@ -1108,7 +1108,7 @@
       "overall": 14,
       "bid": "at-large",
       "net": 15,
-      "power": 16,
+      "power": 17,
       "resume": 15,
       "quad1": "3-1",
       "roadNeutral": "6-1"
@@ -1288,7 +1288,7 @@
       "overall": 71,
       "bid": "auto",
       "net": 186,
-      "power": 175,
+      "power": 176,
       "resume": 156,
       "quad1": "0-5",
       "roadNeutral": "5-8"
