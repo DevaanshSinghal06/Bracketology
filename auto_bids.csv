@@ -2,7 +2,7 @@ conf,team,final_rank,w,l,how
 Big Ten,Illinois,1,11,1,highest ranked
 Big 12,Houston,2,12,1,highest ranked
 SEC,Vanderbilt,4,13,0,highest ranked
-ACC,Duke,7,11,2,highest ranked
+ACC,Duke,6,11,2,highest ranked
 Big East,St. John's,16,12,2,highest ranked
 Pac-12,Utah St.,19,11,2,highest ranked
 Mountain West,Grand Canyon,39,11,2,highest ranked
@@ -22,12 +22,12 @@ Sun Belt,Old Dominion,111,9,4,highest ranked
 Horizon,Wright St.,124,7,5,highest ranked
 Big Sky,Montana St.,125,4,6,highest ranked
 Metro,Siena,126,10,4,highest ranked
-OVC,Tennessee St.,130,4,4,highest ranked
-Ivy League,Penn,133,8,4,highest ranked
+OVC,Tennessee St.,131,4,4,highest ranked
+Ivy League,Penn,134,8,4,highest ranked
 Patriot,Boston University,142,8,4,highest ranked
 ASUN,Queens,164,8,8,highest ranked
 Summit League,South Dakota St.,168,8,4,highest ranked
-SWAC,Bethune Cookman,184,1,11,highest ranked
-NEC,Fairleigh Dickinson,193,6,6,highest ranked
+SWAC,Bethune Cookman,186,1,11,highest ranked
+NEC,Fairleigh Dickinson,191,6,6,highest ranked
 MEAC,Howard,222,7,7,highest ranked
-America East,UMass Lowell,240,6,7,highest ranked
+America East,UMass Lowell,239,6,7,highest ranked
