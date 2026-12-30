@@ -1,33 +1,33 @@
 conf,team,final_rank,w,l,how
-Big Ten,Illinois,1,11,1,highest ranked
-Big 12,Houston,2,12,1,highest ranked
-SEC,Vanderbilt,4,13,0,highest ranked
-ACC,Duke,6,11,2,highest ranked
-Big East,St. John's,16,12,2,highest ranked
-Pac-12,Utah St.,19,11,2,highest ranked
-Mountain West,Grand Canyon,39,11,2,highest ranked
-MVC,Murray St.,42,13,1,highest ranked
-Big South,High Point,46,13,1,highest ranked
-American,Memphis,54,8,5,highest ranked
-WCC,Saint Mary's,57,10,4,highest ranked
-Atlantic 10,George Washington,63,11,2,highest ranked
+Big Ten,Illinois,1,12,1,highest ranked
+Big 12,Houston,2,13,1,highest ranked
+SEC,Vanderbilt,4,14,0,highest ranked
+ACC,Duke,5,11,2,highest ranked
+Big East,St. John's,15,12,2,highest ranked
+Pac-12,Utah St.,19,12,2,highest ranked
+MVC,Murray St.,41,14,1,highest ranked
+Mountain West,Grand Canyon,42,11,2,highest ranked
+Big South,High Point,48,13,1,highest ranked
+American,Memphis,55,8,5,highest ranked
+WCC,Saint Mary's,57,11,4,highest ranked
+Atlantic 10,George Washington,62,11,2,highest ranked
 SoCon,Tennessee Tech,80,9,3,highest ranked
 Big West,UC Santa Barbara,84,8,2,highest ranked
-Southland,McNeese St.,87,9,2,highest ranked
-MAC,Miami OH,88,9,2,highest ranked
-CAA,UNC Wilmington,90,10,1,highest ranked
-CUSA,Western Kentucky,100,7,4,highest ranked
-UAC,Central Arkansas,101,7,4,highest ranked
-Sun Belt,Old Dominion,111,9,4,highest ranked
-Horizon,Wright St.,124,7,5,highest ranked
-Big Sky,Montana St.,125,4,6,highest ranked
-Metro,Siena,126,10,4,highest ranked
-OVC,Tennessee St.,131,4,4,highest ranked
-Ivy League,Penn,134,8,4,highest ranked
-Patriot,Boston University,142,8,4,highest ranked
-ASUN,Queens,164,8,8,highest ranked
-Summit League,South Dakota St.,168,8,4,highest ranked
-SWAC,Bethune Cookman,186,1,11,highest ranked
-NEC,Fairleigh Dickinson,191,6,6,highest ranked
-MEAC,Howard,222,7,7,highest ranked
-America East,UMass Lowell,239,6,7,highest ranked
+MAC,Miami OH,87,9,2,highest ranked
+Southland,McNeese St.,88,9,2,highest ranked
+CAA,UNC Wilmington,91,10,1,highest ranked
+UAC,Central Arkansas,99,7,4,highest ranked
+CUSA,Western Kentucky,103,7,4,highest ranked
+Sun Belt,Old Dominion,113,9,4,highest ranked
+Metro,Siena,123,11,4,highest ranked
+Horizon,Wright St.,125,7,5,highest ranked
+Big Sky,Montana St.,126,4,6,highest ranked
+OVC,Tennessee St.,129,4,4,highest ranked
+Ivy League,Penn,136,8,5,highest ranked
+Patriot,Boston University,141,8,4,highest ranked
+ASUN,Queens,160,8,8,highest ranked
+Summit League,Oral Roberts,172,4,7,highest ranked
+SWAC,Bethune Cookman,191,1,12,highest ranked
+NEC,Fairleigh Dickinson,193,6,7,highest ranked
+MEAC,Howard,224,7,7,highest ranked
+America East,UMass Lowell,238,6,7,highest ranked
