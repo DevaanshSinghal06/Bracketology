@@ -1,11 +1,11 @@
 {
- "built": "2026-12-31 16:24 UTC",
+ "built": "2027-01-01 01:23 UTC",
  "trade": "as seeded",
  "notes": [
-  "Lines 15 and 16 were re-placed together to clear a conflict."
+  "Lines 9 and 15 were re-placed together to clear a conflict."
  ],
  "relaxed": [
-  "Arizona and Baylor (Big 12) could meet in the second round",
+  "Houston and BYU (Big 12) could meet in the second round",
   "Mississippi and Arkansas (SEC) could meet in the second round",
   "Nebraska and Michigan (Big Ten) could meet in the second round"
  ],
@@ -199,16 +199,16 @@
     ],
     "8": [
      {
-      "name": "Marquette",
-      "conf": "Big East",
-      "record": "10-4",
-      "overall": 31,
+      "name": "Tennessee",
+      "conf": "SEC",
+      "record": "11-3",
+      "overall": 32,
       "bid": "at-large",
-      "net": 20,
-      "power": 20,
-      "resume": 53,
-      "quad1": "0-3",
-      "roadNeutral": "1-4"
+      "net": 41,
+      "power": 32,
+      "resume": 31,
+      "quad1": "2-3",
+      "roadNeutral": "2-3"
      }
     ],
     "9": [
@@ -309,42 +309,42 @@
     ],
     "15": [
      {
-      "name": "Old Dominion",
+      "name": "James Madison",
       "conf": "Sun Belt",
       "record": "9-4",
       "overall": 64,
       "bid": "auto",
-      "net": 112,
-      "power": 131,
-      "resume": 107,
-      "quad1": "0-2",
-      "roadNeutral": "3-4"
+      "net": 114,
+      "power": 112,
+      "resume": 118,
+      "quad1": "0-1",
+      "roadNeutral": "4-2"
      }
     ],
     "16": [
      {
-      "name": "Penn",
-      "conf": "Ivy League",
-      "record": "8-5",
-      "overall": 69,
+      "name": "Bethune Cookman",
+      "conf": "SWAC",
+      "record": "1-12",
+      "overall": 73,
       "bid": "auto",
-      "net": 146,
-      "power": 134,
-      "resume": 134,
-      "quad1": "0-2",
-      "roadNeutral": "3-4"
+      "net": 170,
+      "power": 169,
+      "resume": 229,
+      "quad1": "0-8",
+      "roadNeutral": "1-12"
      },
      {
-      "name": "Boston University",
-      "conf": "Patriot",
-      "record": "9-4",
-      "overall": 70,
+      "name": "Fairleigh Dickinson",
+      "conf": "NEC",
+      "record": "6-7",
+      "overall": 74,
       "bid": "auto",
-      "net": 135,
-      "power": 179,
-      "resume": 126,
-      "quad1": "0-0",
-      "roadNeutral": "6-3"
+      "net": 237,
+      "power": 285,
+      "resume": 123,
+      "quad1": "0-4",
+      "roadNeutral": "3-7"
      }
     ]
    }
@@ -467,7 +467,7 @@
       "overall": 17,
       "bid": "auto",
       "net": 22,
-      "power": 22,
+      "power": 21,
       "resume": 19,
       "quad1": "3-3",
       "roadNeutral": "3-3"
@@ -620,7 +620,7 @@
       "bid": "auto",
       "net": 101,
       "power": 104,
-      "resume": 133,
+      "resume": 132,
       "quad1": "0-0",
       "roadNeutral": "5-5"
      },
@@ -631,7 +631,7 @@
       "overall": 66,
       "bid": "auto",
       "net": 141,
-      "power": 152,
+      "power": 154,
       "resume": 99,
       "quad1": "0-2",
       "roadNeutral": "6-4"
@@ -639,28 +639,28 @@
     ],
     "16": [
      {
-      "name": "Howard",
-      "conf": "MEAC",
-      "record": "7-7",
-      "overall": 75,
+      "name": "Queens",
+      "conf": "ASUN",
+      "record": "8-8",
+      "overall": 71,
       "bid": "auto",
-      "net": 218,
-      "power": 212,
-      "resume": 228,
-      "quad1": "1-0",
-      "roadNeutral": "4-5"
+      "net": 178,
+      "power": 172,
+      "resume": 152,
+      "quad1": "0-5",
+      "roadNeutral": "5-8"
      },
      {
-      "name": "UMass Lowell",
-      "conf": "America East",
-      "record": "6-7",
-      "overall": 76,
+      "name": "Oral Roberts",
+      "conf": "Summit League",
+      "record": "4-7",
+      "overall": 72,
       "bid": "auto",
-      "net": 220,
-      "power": 260,
-      "resume": 239,
-      "quad1": "0-1",
-      "roadNeutral": "4-5"
+      "net": 164,
+      "power": 202,
+      "resume": 167,
+      "quad1": "0-4",
+      "roadNeutral": "1-6"
      }
     ]
    }
@@ -755,7 +755,7 @@
       "overall": 12,
       "bid": "at-large",
       "net": 19,
-      "power": 14,
+      "power": 13,
       "resume": 10,
       "quad1": "2-1",
       "roadNeutral": "4-1"
@@ -805,30 +805,30 @@
     ],
     "7": [
      {
+      "name": "Creighton",
+      "conf": "Big East",
+      "record": "10-4",
+      "overall": 28,
+      "bid": "at-large",
+      "net": 49,
+      "power": 38,
+      "resume": 22,
+      "quad1": "4-3",
+      "roadNeutral": "4-3"
+     }
+    ],
+    "8": [
+     {
       "name": "BYU",
       "conf": "Big 12",
       "record": "11-3",
-      "overall": 28,
+      "overall": 29,
       "bid": "at-large",
       "net": 25,
       "power": 25,
       "resume": 39,
       "quad1": "0-3",
       "roadNeutral": "4-2"
-     }
-    ],
-    "8": [
-     {
-      "name": "Creighton",
-      "conf": "Big East",
-      "record": "10-4",
-      "overall": 29,
-      "bid": "at-large",
-      "net": 49,
-      "power": 39,
-      "resume": 22,
-      "quad1": "4-3",
-      "roadNeutral": "4-3"
      }
     ],
     "9": [
@@ -839,7 +839,7 @@
       "overall": 34,
       "bid": "at-large",
       "net": 28,
-      "power": 41,
+      "power": 42,
       "resume": 29,
       "quad1": "1-3",
       "roadNeutral": "4-3"
@@ -847,16 +847,16 @@
     ],
     "10": [
      {
-      "name": "Grand Canyon",
-      "conf": "Mountain West",
-      "record": "11-2",
-      "overall": 42,
-      "bid": "auto",
-      "net": 48,
-      "power": 49,
-      "resume": 30,
-      "quad1": "1-2",
-      "roadNeutral": "3-2"
+      "name": "Baylor",
+      "conf": "Big 12",
+      "record": "9-3",
+      "overall": 37,
+      "bid": "at-large",
+      "net": 29,
+      "power": 33,
+      "resume": 43,
+      "quad1": "1-3",
+      "roadNeutral": "2-3"
      }
     ],
     "11": [
@@ -933,7 +933,7 @@
       "overall": 62,
       "bid": "auto",
       "net": 115,
-      "power": 126,
+      "power": 127,
       "resume": 65,
       "quad1": "0-4",
       "roadNeutral": "4-4"
@@ -947,7 +947,7 @@
       "overall": 63,
       "bid": "auto",
       "net": 102,
-      "power": 105,
+      "power": 103,
       "resume": 95,
       "quad1": "1-1",
       "roadNeutral": "3-4"
@@ -955,28 +955,28 @@
     ],
     "16": [
      {
-      "name": "Queens",
-      "conf": "ASUN",
-      "record": "8-8",
-      "overall": 71,
+      "name": "Howard",
+      "conf": "MEAC",
+      "record": "7-7",
+      "overall": 75,
       "bid": "auto",
-      "net": 178,
-      "power": 173,
-      "resume": 152,
-      "quad1": "0-5",
-      "roadNeutral": "5-8"
+      "net": 218,
+      "power": 212,
+      "resume": 228,
+      "quad1": "1-0",
+      "roadNeutral": "4-5"
      },
      {
-      "name": "Oral Roberts",
-      "conf": "Summit League",
-      "record": "4-7",
-      "overall": 72,
+      "name": "UMass Lowell",
+      "conf": "America East",
+      "record": "6-7",
+      "overall": 76,
       "bid": "auto",
-      "net": 164,
-      "power": 202,
-      "resume": 166,
-      "quad1": "0-4",
-      "roadNeutral": "1-6"
+      "net": 220,
+      "power": 260,
+      "resume": 239,
+      "quad1": "0-1",
+      "roadNeutral": "4-5"
      }
     ]
    }
@@ -1099,7 +1099,7 @@
       "overall": 19,
       "bid": "auto",
       "net": 13,
-      "power": 21,
+      "power": 20,
       "resume": 23,
       "quad1": "3-2",
       "roadNeutral": "4-2"
@@ -1113,7 +1113,7 @@
       "overall": 22,
       "bid": "at-large",
       "net": 23,
-      "power": 13,
+      "power": 14,
       "resume": 35,
       "quad1": "1-4",
       "roadNeutral": "1-4"
@@ -1138,7 +1138,7 @@
       "name": "TCU",
       "conf": "Big 12",
       "record": "12-2",
-      "overall": 32,
+      "overall": 31,
       "bid": "at-large",
       "net": 36,
       "power": 40,
@@ -1149,30 +1149,30 @@
     ],
     "9": [
      {
-      "name": "Tennessee",
-      "conf": "SEC",
-      "record": "11-3",
+      "name": "Marquette",
+      "conf": "Big East",
+      "record": "10-4",
       "overall": 33,
       "bid": "at-large",
-      "net": 41,
-      "power": 32,
-      "resume": 31,
-      "quad1": "2-3",
-      "roadNeutral": "2-3"
+      "net": 20,
+      "power": 22,
+      "resume": 53,
+      "quad1": "0-3",
+      "roadNeutral": "1-4"
      }
     ],
     "10": [
      {
-      "name": "Baylor",
-      "conf": "Big 12",
-      "record": "9-3",
-      "overall": 37,
-      "bid": "at-large",
-      "net": 29,
-      "power": 33,
-      "resume": 43,
-      "quad1": "1-3",
-      "roadNeutral": "2-3"
+      "name": "Grand Canyon",
+      "conf": "Mountain West",
+      "record": "11-2",
+      "overall": 42,
+      "bid": "auto",
+      "net": 48,
+      "power": 49,
+      "resume": 30,
+      "quad1": "1-2",
+      "roadNeutral": "3-2"
      }
     ],
     "11": [
@@ -1263,7 +1263,7 @@
       "overall": 67,
       "bid": "auto",
       "net": 119,
-      "power": 121,
+      "power": 120,
       "resume": 142,
       "quad1": "0-4",
       "roadNeutral": "1-6"
@@ -1275,36 +1275,36 @@
       "overall": 68,
       "bid": "auto",
       "net": 132,
-      "power": 143,
-      "resume": 119,
+      "power": 140,
+      "resume": 120,
       "quad1": "0-3",
       "roadNeutral": "3-4"
      }
     ],
     "16": [
      {
-      "name": "Bethune Cookman",
-      "conf": "SWAC",
-      "record": "1-12",
-      "overall": 73,
+      "name": "Penn",
+      "conf": "Ivy League",
+      "record": "8-5",
+      "overall": 69,
       "bid": "auto",
-      "net": 170,
-      "power": 168,
-      "resume": 229,
-      "quad1": "0-8",
-      "roadNeutral": "1-12"
+      "net": 146,
+      "power": 132,
+      "resume": 133,
+      "quad1": "0-2",
+      "roadNeutral": "3-4"
      },
      {
-      "name": "Fairleigh Dickinson",
-      "conf": "NEC",
-      "record": "6-7",
-      "overall": 74,
+      "name": "Boston University",
+      "conf": "Patriot",
+      "record": "9-4",
+      "overall": 70,
       "bid": "auto",
-      "net": 237,
-      "power": 285,
-      "resume": 122,
-      "quad1": "0-4",
-      "roadNeutral": "3-7"
+      "net": 135,
+      "power": 178,
+      "resume": 126,
+      "quad1": "0-0",
+      "roadNeutral": "6-3"
      }
     ]
    }
@@ -1326,23 +1326,34 @@
    "day": "Tuesday",
    "site": "Dayton",
    "region": "East",
+   "seed": 16,
+   "teams": [
+    "Bethune Cookman",
+    "Fairleigh Dickinson"
+   ],
+   "winnerPlaysIn": "Omaha"
+  },
+  {
+   "day": "Tuesday",
+   "site": "Dayton",
+   "region": "South",
+   "seed": 16,
+   "teams": [
+    "Howard",
+    "UMass Lowell"
+   ],
+   "winnerPlaysIn": "Fort Worth"
+  },
+  {
+   "day": "Tuesday",
+   "site": "Wichita",
+   "region": "East",
    "seed": 12,
    "teams": [
     "Auburn",
     "Michigan"
    ],
    "winnerPlaysIn": "Spokane"
-  },
-  {
-   "day": "Tuesday",
-   "site": "Dayton",
-   "region": "East",
-   "seed": 16,
-   "teams": [
-    "Penn",
-    "Boston University"
-   ],
-   "winnerPlaysIn": "Omaha"
   },
   {
    "day": "Tuesday",
@@ -1367,17 +1378,6 @@
    "winnerPlaysIn": "Spokane"
   },
   {
-   "day": "Tuesday",
-   "site": "Wichita",
-   "region": "South",
-   "seed": 16,
-   "teams": [
-    "Queens",
-    "Oral Roberts"
-   ],
-   "winnerPlaysIn": "Fort Worth"
-  },
-  {
    "day": "Wednesday",
    "site": "Dayton",
    "region": "Midwest",
@@ -1394,8 +1394,8 @@
    "region": "Midwest",
    "seed": 16,
    "teams": [
-    "Howard",
-    "UMass Lowell"
+    "Queens",
+    "Oral Roberts"
    ],
    "winnerPlaysIn": "Louisville"
   },
@@ -1405,8 +1405,8 @@
    "region": "West",
    "seed": 16,
    "teams": [
-    "Bethune Cookman",
-    "Fairleigh Dickinson"
+    "Penn",
+    "Boston University"
    ],
    "winnerPlaysIn": "Charlotte"
   },
@@ -1466,8 +1466,8 @@
   "nextFourOut": [
    "North Carolina",
    "New Mexico",
-   "Ohio St.",
-   "Purdue"
+   "Purdue",
+   "Ohio St."
   ]
  }
 }
